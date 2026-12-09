@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>检索 on b1indsight</title>
+		<link>https://b1indsight.github.io/tags/%E6%A3%80%E7%B4%A2/</link>
+		<description>Recent content in 检索 on b1indsight</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 09 Dec 2026 02:34:00 +0800</lastBuildDate>
+		
+			<atom:link href="https://b1indsight.github.io/tags/%E6%A3%80%E7%B4%A2/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2026的RAG</title>
+				<link>https://b1indsight.github.io/posts/2026_rag/</link>
+				<pubDate>Wed, 09 Dec 2026 02:34:00 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/2026_rag/</guid>
+				<description>&lt;p&gt;2023-2024年我大约在@jiayuan的devv.ai上花了大约300$，因为我当时认为相比于大多数人看好的Perplexity来说，作为一个以在线搜索为主的问答AI工具，devv对RAG做了一些非常正确的选择，使得它成为了一个更好的AI搜索工具。简单的说有下面的几点。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

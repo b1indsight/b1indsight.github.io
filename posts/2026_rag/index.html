@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr"
+    data-theme="catppuccin-light"
+    data-layout="centered">
+
+<head>
+  
+  <meta name="generator" content="Hugo 0.172.0">
+  <meta name="generator-theme" content="Book Theme: https://github.com/alex-shpak/hugo-book">
+
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3440">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no"><meta property="og:url" content="https://b1indsight.github.io/posts/2026_rag/">
+	<meta property="og:site_name" content="b1indsight">
+	<meta property="og:title" content="2026的RAG">
+	<meta property="og:description" content="一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-12-09T02:34:00+08:00">
+		<meta property="article:modified_time" content="2026-12-09T02:34:00+08:00">
+		<meta property="article:tag" content="RAG">
+		<meta property="article:tag" content="检索">
+		<meta property="article:tag" content="LLM">
+		<meta property="og:image" content="https://b1indsight.github.io/images/og-featured.png">
+
+
+	<meta itemprop="name" content="2026的RAG">
+	<meta itemprop="description" content="一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估">
+	<meta itemprop="datePublished" content="2026-12-09T02:34:00+08:00">
+	<meta itemprop="dateModified" content="2026-12-09T02:34:00+08:00">
+	<meta itemprop="wordCount" content="4037">
+	<meta itemprop="image" content="https://b1indsight.github.io/images/og-featured.png">
+	<meta itemprop="keywords" content="RAG,检索,LLM">
+
+<title>2026的RAG • b1indsight</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="manifest" href="/manifest.json">
+<link rel="canonical" href="https://b1indsight.github.io/posts/2026_rag/">
+<link rel="stylesheet" href="/book.min.744580663b76732a2e0d75f87cbd539117d0ba6f0564f993fe275aa1967a6766.css" integrity="sha256-dEWAZjt2cyouDXX4fL1TkRfQum8FZPmT/idaoZZ6Z2Y=" crossorigin="anonymous">
+
+
+<script type="module" src="/zh.search.min.bde27da20eb2204d60e6d0dc1896eb66b03bf33a861331b1837074f3675ecb6f.js" integrity="sha256-veJ9og6yIE1g5tDcGJbrZrA78zqGEzGxg3B082dey28=" crossorigin="anonymous"></script>
+  
+</head>
+
+<body dir="ltr" class="book-kind-page book-type-posts">
+  <div class="book-container flex">
+    
+<aside class="book-menu" aria-label="Menu">
+  <div class="book-menu-content">
+    
+  <nav>
+<div class="book-brand">
+  <a class="flex align-center" href="/"><span>b1indsight</span>
+  </a>
+</div>
+
+<div class="book-search hidden">
+  <input id="book-search-input" type="text" role="searchbox" enterkeyhint="search"
+    placeholder="搜索"
+    aria-label="搜索"
+    maxlength="64" />
+  <div class="book-search-spinner hidden"></div>
+  <ul id="book-search-results" aria-live="polite"></ul>
+</div>
+<script>document.querySelector(".book-search").classList.remove("hidden")</script>
+
+
+
+
+
+
+
+
+
+
+
+  
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/" class="">
+      Posts</a>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/2026_rag/" class="active">
+      2026的RAG</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/normal_accident/" class="">
+      正常事故</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/super_and_mro_algorithm/" class="">
+      Super函数和mro算法</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/q_magic/" class="">
+      Q&#39;s magic</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/read_flask_source_code_1/" class="">
+      Flask 源码阅读（1） : request的处理流程</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/from_zero_to_a_python_interpreter_1/" class="">
+      从零开始的python解释器（1）</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/juc_aqs/" class="">
+      JUC包AQS设计</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/effecient_method_of_scotty/" class="">
+      斯科特杨的高效率方法</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/about/" class="">
+      About</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+
+
+
+
+
+
+
+
+
+
+<ul><li><a href="https://github.com/b1indsight" title="Github" target="_blank" rel="noopener">Github</a></li><li><a href="/tags/" title="Tags">Tags</a></li></ul>
+
+
+
+
+
+
+
+</nav>
+
+
+
+
+  <script>(function(){var e=document.querySelector("aside .book-menu-content");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
+
+
+
+  </div>
+</aside>
+ 
+
+    <header class="book-header hidden">
+      
+  <div class="flex align-center justify-between gap">
+  <input type="checkbox" class="toggle" id="menu-control" />
+  <label for="menu-control" aria-label="Menu">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#menu"></use></svg>
+  </label>
+
+  <div class="book-brand">
+  <a class="flex align-center" href="/"><span>b1indsight</span>
+  </a>
+</div>
+
+
+  
+  <input type="checkbox" class="toggle" id="toc-control" />
+  <label for="toc-control" aria-label="Table of Contents">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#toc"></use></svg>
+  </label>
+  
+</div>
+
+ 
+    </header>
+
+    <main class="book-page">
+      
+      
+
+
+      
+<article class="markdown book-post">
+  <h1>
+    2026的RAG
+  </h1>
+  
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>十二月 9, 2026</span>
+  </a>
+
+
+
+  
+
+  
+  <div class="text-small">
+    
+      <a href="/tags/rag/">RAG</a>, 
+      <a href="/tags/%E6%A3%80%E7%B4%A2/">检索</a>, 
+      <a href="/tags/llm/">LLM</a>
+  </div>
+  
+
+
+  <div class="book-post-content markdown-inner"><p>2023-2024年我大约在@jiayuan的devv.ai上花了大约300$，因为我当时认为相比于大多数人看好的Perplexity来说，作为一个以在线搜索为主的问答AI工具，devv对RAG做了一些非常正确的选择，使得它成为了一个更好的AI搜索工具。简单的说有下面的几点。</p>
+<ul>
+<li><strong>对收录来源做自建索引。</strong> 这一点在现在看起来很平常，但是其实如果你用过当初的Perplexity就会发现，一般来说比较好的是直接对谷歌搜索做处理，更差的是百度搜索。真正对搜索结果提前预处理做自己的倒排索引的人其实不多。</li>
+<li><strong>混合检索。</strong> 这一点也是同样的，到现在的RAG项目都有人要全靠embedding之后向量数据库检索，做直接元数据检索加embedding的人也不多，即使前几个月看大众点评也仍然是这样，这种检索其实效果很差，但是是前几年很流行的方法。</li>
+<li><strong>AI系统自评估。</strong> 用AI来评估生成效果这件事其实应该是很符合直觉的，但是在前几年，我一度怀疑只有OpenAI的这几个模型厂会很大强度的做这件事。</li>
+</ul>
+<p>以上其实代表这几年做自己的ai搜索的几个更好的实践，覆盖一个典型RAG系统的几个部分，接下来详细讲讲暂时我认为的目前一个比较合格的RAG实现。</p>
+<h2 id="1-预处理">1. 预处理<a class="anchor" href="#1-%e9%a2%84%e5%a4%84%e7%90%86" aria-label="Link"></a></h2>
+<p>通常我们在八股文里会考察chunking，embedding，向量数据库选择等等等等，这里我更喜欢用预处理来包括它，不过总之它们是一个RAG系统基本都做的事，但是我更偏好于元数据和全文搜索为主体，所以这里并不想以通常八股的方式来描述这个流程。</p>
+<h3 id="11-文档处理">1.1 文档处理<a class="anchor" href="#11-%e6%96%87%e6%a1%a3%e5%a4%84%e7%90%86" aria-label="Link"></a></h3>
+<p>文档处理原本是比较头疼的事，有很多dirtywork要做，但是现在基本在Gemini 3.1 Flash-Lite这种OCR效果不错的一般模型可以直接处理整个PDF图到文字，还原图表也基本没什么问题。对于插图和表格，可以直接转Markdown的部分尽量直接转成Markdown表格，其他可以直接用LLM生成精确描述做处理，在检索出来之后把原始图片送给模型输入推理。</p>
+<h3 id="12-切分">1.2 切分<a class="anchor" href="#12-%e5%88%87%e5%88%86" aria-label="Link"></a></h3>
+<p>对文档的切分总是好的，我们都知道基于attention的模型在上下文中，不同位置的内容总是拥有不同的关注度，而上下文总是稀缺的（我之后会详细讲这个判断），所以做到更短更准确的切分，可以有效提高回复准确性，即使没有提高，至少它可以省钱。</p>
+<p>切分最简单的方式是等比或者等长切分，其次是依靠文档自己的结构，比如沿段落和章节切分，这里切分允许重叠一部分，反正成本不会提升很高，但是可以有效保留chunk的语义完整度。另外一种是试图用embedding来查找语义不连续的地方，切分文档，这种办法现在看来不太经济，毕竟你能找到的大多数不连续单独地方都可以简单递归切分得到。</p>
+<p>递归切分是一种简单的文档结构切分方法，我们先预设一个分隔符优先级列表，然后按最大优先级的符号切分，如果chunk小于chunk_size，那么切分成功，否则继续用下一级的分隔符执行切分。生成chunk时，过一个滑动窗口尽可能合并小的chunk，组成大chunk，参考 <a href="https://docs.langchain.com/oss/python/integrations/splitters">LangChain Splitters</a>。</p>
+<h3 id="13-chunk构造">1.3 chunk构造<a class="anchor" href="#13-chunk%e6%9e%84%e9%80%a0" aria-label="Link"></a></h3>
+<p>构造 chunk 的首要要做的事是复合上下文相关的元数据，对于一篇典型Markdown文档，可以简单直接把它父路径上的一条分支的标题都附加到chunk上，组成整个文本送去embedding。对于tag或者主题之类的元数据，可以自然语言拼接一段文本放到前端。</p>
+<p>这里效果更好的方式是 <a href="https://www.anthropic.com/research/contextual-retrieval">Contextual Retrieval</a>，Anthropic 在2024年9月提到了这种方法，先把整个文档附加当前chunk送入LLM，生成50-100token的附加背景说明到chunk最前端。这种方法的一个关键之处在于，通过固定整篇文章作为prompt的前缀，可以有效复用缓存，可以简单估计一下，作为前缀大约有一篇文章加上固定提示词的token，每个单次处理传入整篇文章无重复的一部分，无缓存的输入token大约只有2倍文档长度加固定开支。</p>
+<h3 id="14-embedding">1.4 embedding<a class="anchor" href="#14-embedding" aria-label="Link"></a></h3>
+<p>embedding是指chunk经模型映射为高维向量的过程，目前比较看好的是EmbeddingGemma 2默认768维，模型规模740M，纯文本核心只有270M参数，支持8k上下文，在BF16精度只有1.5G显存占用，整体资源消耗很少，并且可以支持跨越文字到视频的多模态，作为辅助检索还算足够。</p>
+<h2 id="2-检索">2. 检索<a class="anchor" href="#2-%e6%a3%80%e7%b4%a2" aria-label="Link"></a></h2>
+<h3 id="21-向量检索">2.1 向量检索<a class="anchor" href="#21-%e5%90%91%e9%87%8f%e6%a3%80%e7%b4%a2" aria-label="Link"></a></h3>
+<p>向量检索是一个用向量化之后的查询去查找最近似向量的过程，衡量相似度常用指标是余弦相似度，两向量点积与两向量模长之积相除：</p>
+<span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo separator="true">,</mo><mi>B</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mi>A</mi><mo>⋅</mo><mi>B</mi></mrow><mrow><mi mathvariant="normal">∥</mi><mi>A</mi><mi mathvariant="normal">∥</mi><mtext> </mtext><mi mathvariant="normal">∥</mi><mi>B</mi><mi mathvariant="normal">∥</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">
+\cos(A,B) = \frac{A \cdot B}{\Vert A \Vert \, \Vert B \Vert}
+</annotation></semantics></math></span><link rel="stylesheet" href="/katex/katex.min.css" /><p>当两个向量长度都被归一化时，此时余弦相似度可以直接点积得到。</p>
+<h3 id="22-bm25">2.2 BM25<a class="anchor" href="#22-bm25" aria-label="Link"></a></h3>
+<p>BM25的公式如下：</p>
+<span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>Score</mtext><mo stretchy="false">(</mo><mi>D</mi><mo separator="true">,</mo><mi>Q</mi><mo stretchy="false">)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mi>q</mi><mo>∈</mo><mi>Q</mi></mrow></munder><mtext>IDF</mtext><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">)</mo><mo>⋅</mo><mtext>TF_part</mtext><mo stretchy="false">(</mo><mi>q</mi><mo separator="true">,</mo><mi>D</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">
+\text{Score}(D, Q) = \sum_{q \in Q} \text{IDF}(q) \cdot \text{TF\_part}(q, D)
+</annotation></semantics></math></span><p>其中：</p>
+<ul>
+<li>
+<p><strong>稀有度权重</strong>：N为文档总数，n是拥有候选词q的文档数，越稀有的词n值越小，权重越大。</p>
+<span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>IDF</mtext><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">)</mo><mo>=</mo><mi>ln</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mfrac><mrow><mi>N</mi><mo>−</mo><mi>n</mi><mo>+</mo><mn>0.5</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>0.5</mn></mrow></mfrac><mo>+</mo><mn>1</mn><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+  \text{IDF}(q) = \ln\left(\frac{N - n + 0.5}{n + 0.5} + 1\right)
+  </annotation></semantics></math></span></li>
+<li>
+<p><strong>词频和长度归一化项</strong>：</p>
+<span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>TF_part</mtext><mo stretchy="false">(</mo><mi>q</mi><mo separator="true">,</mo><mi>D</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mi>f</mi><mo>⋅</mo><mo stretchy="false">(</mo><msub><mi>k</mi><mn>1</mn></msub><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mrow><mi>f</mi><mo>+</mo><mi>K</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">
+  \text{TF\_part}(q, D) = \frac{f \cdot (k_1 + 1)}{f + K}
+  </annotation></semantics></math></span></li>
+<li>
+<p><strong>长度惩罚系数</strong>：$k_1$ 的通常默认值为 1.2，$b = 0.75$。</p>
+<span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>K</mi><mo>=</mo><msub><mi>k</mi><mn>1</mn></msub><mo>⋅</mo><mrow><mo fence="true">(</mo><mn>1</mn><mo>−</mo><mi>b</mi><mo>+</mo><mi>b</mi><mo>⋅</mo><mfrac><mrow><mi mathvariant="normal">∣</mi><mi>D</mi><mi mathvariant="normal">∣</mi></mrow><mtext>avgdl</mtext></mfrac><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+  K = k_1 \cdot \left(1 - b + b \cdot \frac{\vert D \vert}{\text{avgdl}}\right)
+  </annotation></semantics></math></span></li>
+</ul>
+<p>最终查询得分由各词的加权相加得到。</p>
+<p>在计算与维护时，文档总数N是一个全局计数器，n则可以对不同块的数据维护计数器得到，avgdl是平均文档长度，可以由文档总长度/N获取，这几个计数器都是可以增量更新的，对于数据维护来说，更新代价也更低。这里倒排索引删除时通常维护n变更的代价比较大，在更新时并不会实时扣减n，计算会有一定误差。不过整个计算方式不需要GPU计算，整体速度和成本都较低，使得它成为一个普遍的选择。</p>
+<h3 id="23-倒数排名融合">2.3 倒数排名融合<a class="anchor" href="#23-%e5%80%92%e6%95%b0%e6%8e%92%e5%90%8d%e8%9e%8d%e5%90%88" aria-label="Link"></a></h3>
+<p>多路检索的结果通常通过 RRF 来融合成一组候选。RRF 的公式为：</p>
+<span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>RRF_score</mtext><mo stretchy="false">(</mo><mi>d</mi><mo stretchy="false">)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mi>r</mi><mo>∈</mo><mi>R</mi></mrow></munder><mfrac><mn>1</mn><mrow><mi>k</mi><mo>+</mo><msub><mtext>rank</mtext><mi>r</mi></msub><mo stretchy="false">(</mo><mi>d</mi><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">
+\text{RRF\_score}(d) = \sum_{r \in R} \frac{1}{k + \text{rank}_r(d)}
+</annotation></semantics></math></span><p>通常认为多个检索方式同时命中的 chunk 拥有更大的相关性，同时排序更前的 chunk 应当拥有更多的得分，此时我们需要一个 1/x 倒数将排名转换为得分大小，同时将各路来源加和作为最终的分数。分母的 k 作为平滑系数，用来减弱小排名带来的值的巨大差距，k 在通常的使用中选择 60 为默认值。</p>
+<h3 id="24-rerank">2.4 rerank<a class="anchor" href="#24-rerank" aria-label="Link"></a></h3>
+<p>rerank这个过程指的是将向量检索和BM25匹配的结果过滤重检索的过程。这里通常是将各路Top-50的结果组合，然后按相关性排序获取Top-K，通常是Top-20的结果的流程。这里模型通常是Qwen3-Reranker-4B，不过我另外更好的偏好是 <a href="https://huggingface.co/jinaai/jina-reranker-v3.5">jina-reranker-v3.5</a>，主要优势在于0.6B的规模下效果差异并不是很大，同时基于Listwise 重排 + 混合注意力的结构具有131k的上下文足够全部送进去一次排序，在延迟上很有优势。但是代价在于这个模型本身是 <strong>CC-BY-NC-4.0</strong> 协议禁止免费商用，个人则不在限制范围。</p>
+<h3 id="25-混合与返回">2.5 混合与返回<a class="anchor" href="#25-%e6%b7%b7%e5%90%88%e4%b8%8e%e8%bf%94%e5%9b%9e" aria-label="Link"></a></h3>
+<p>rerank之后的结果通常使用Parent-Child Aggregation策略，即是在匹配中使用较小的chunk，但是返回结果则使用相对应的更大chunk来给前端AI。也就是说当筛选出的子段落都曾属于一个父段落时此时可以根据父段落去重，然后我们返回一个完整的父段落，而不是各自的子段落。接下来是拼接相邻的chunk，如果相邻两chunk的内容的头尾有相同的内容，那么就按他们的顺序把他们拼接起来。</p>
+<p>返回的结果总是要复合元数据，包裹在固定的分隔符块中，以免造成模型的误认。同时根据rerank分数重排结果，LLM总是头尾注意力更高，但是避免前缀缓存冲突，总是把分数更高的放到尾部更好。</p>
+<h2 id="3-评估和自优化">3. 评估和自优化<a class="anchor" href="#3-%e8%af%84%e4%bc%b0%e5%92%8c%e8%87%aa%e4%bc%98%e5%8c%96" aria-label="Link"></a></h2>
+<h3 id="31-评估指标">3.1 评估指标<a class="anchor" href="#31-%e8%af%84%e4%bc%b0%e6%8c%87%e6%a0%87" aria-label="Link"></a></h3>
+<ul>
+<li><strong>召回率</strong>：简单可以用标准答案测试，当RAG系统筛选出的chunk中有n个chunk命中答案需求，但是标准答案一共需求m个，此时可以看作是n/m。但是鉴于chunk大小可变，同时标准答案标注工作也比较繁重，可以考虑使用另一个做法代替，即当答案有m个论述，其中n个有chunk支持时，可以看作是n/m。</li>
+<li><strong>精确率</strong>：可以看作召回的chunk中相关的数目比率，同时可以复合rerank排序，这样加上排序相关权重，可以惩罚召回但是对相关判断错误的情况。</li>
+<li><strong>相关性</strong>：是评估输出结果与问题相关的程度，可以通过拆分输出结果中的论述，计算相关论述占总论述的比例。参考 <a href="https://qaskills.sh/blog/testing-rag-answer-relevance-thresholds">Testing RAG Answer Relevance Thresholds</a>。</li>
+</ul>
+<h3 id="32-agent自检索">3.2 agent自检索<a class="anchor" href="#32-agent%e8%87%aa%e6%a3%80%e7%b4%a2" aria-label="Link"></a></h3>
+<p>对于检索需求来说，要不要检索和通过以什么方式来检索成为agent切入的一个地点，可以切入的地方有这么几个问题：</p>
+<ol>
+<li>这个问题可以通过自己的内化知识解决还是需要检索</li>
+<li>一个问题需要转换为几次检索</li>
+<li>各自检索的需求对应各自检索方式，毕竟没有人希望RAG系统通过向量数据库去搜索id</li>
+<li>是否需要深度继续检索，如果当前结果无法有效解决问题，那么是否要继续检索</li>
+</ol>
+<p>这样就越来越通用agent耦合的更紧密了。</p>
+<h3 id="33-知识更新">3.3 知识更新<a class="anchor" href="#33-%e7%9f%a5%e8%af%86%e6%9b%b4%e6%96%b0" aria-label="Link"></a></h3>
+<ul>
+<li>普通的RAG系统是关系型数据库和向量数据库的组合，新增知识就是正常的写入流程，文档更新则可以直接替换文档或者插入diff，都是工程问题。</li>
+<li>而在于微软的GraphRAG发布之后，索引的知识被LLM抽取成实体与实体之间的关系构造成图，这样造成了更新压力，知识的加入是连接实体与旧有图的过程，但是知识更改和废弃则需要沿节点恢复影响和实体内容，直到全部重建，则成本很难接受。</li>
+<li>Graphiti 在抽取节点和关系边之后，添加了事件有效事件和系统记录时间，通过这个方式将更新转换为仅追加输入的过程。Graphiti将新的信息先抽取出节点和关系，然后对节点实体与等价的事实边进行去重合并。日常维护中，按引用计数的思路删除失效节点和失效边。对于长期运行的图谱，仍然需要定期合并同义实体和去重，控制图的单节点度数规模。</li>
+</ul>
+<h2 id="总结">总结<a class="anchor" href="#%e6%80%bb%e7%bb%93" aria-label="Link"></a></h2>
+<p>总的来说，RAG现在在2026年已经变成一个基本上培训班也可以糊的七七八八的领域，但是提高效果又是有各种各样的细节。未来与模型上下文的搏斗还是暂时看起来无穷无尽的，随着之后agent外围的建设越来越重型，可能与agent紧密结合的记忆系统会让将来的rag再发光发热吧。</p>
+</div>
+</article>
+ 
+      
+
+      <footer class="book-footer">
+        
+  <div class="flex flex-wrap justify-between">
+  <div>
+  
+  </div>
+  <div>
+  
+    <a href="/posts/normal_accident/" class="flex align-center">
+      <span>正常事故</span>
+      <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#forward"></use></svg>
+    </a>
+  
+  </div>
+</div>
+
+ 
+        
+  
+  <div class="book-comments"><script src="https://utteranc.es/client.js"
+        repo="b1indsight/b1indsight.github.io"
+        issue-term="pathname"
+        theme="github-light"
+        crossorigin="anonymous"
+        async>
+</script></div>
+  
+ 
+        
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "628237ae497b43aea84d25eaafd3daf8"}'></script>
+        
+  
+ 
+        
+  
+    <script>(function(){document.querySelectorAll("pre:has(code)").forEach(e=>{e.addEventListener("click",e.focus),e.addEventListener("copy",function(t){if(t.preventDefault(),navigator.clipboard){const t=window.getSelection().toString()||e.textContent;navigator.clipboard.writeText(t)}})})})()</script>
+  
+
+      </footer>
+
+      <label for="menu-control" class="hidden book-menu-overlay" aria-hidden="true"></label>
+    </main>
+
+    
+  
+  <aside class="book-toc" aria-label="Table of Contents">
+    <div class="book-toc-content">
+      
+  
+<nav id="TableOfContents">
+  <ul>
+    <li><a href="#1-预处理">1. 预处理</a>
+      <ul>
+        <li><a href="#11-文档处理">1.1 文档处理</a></li>
+        <li><a href="#12-切分">1.2 切分</a></li>
+        <li><a href="#13-chunk构造">1.3 chunk构造</a></li>
+        <li><a href="#14-embedding">1.4 embedding</a></li>
+      </ul>
+    </li>
+    <li><a href="#2-检索">2. 检索</a>
+      <ul>
+        <li><a href="#21-向量检索">2.1 向量检索</a></li>
+        <li><a href="#22-bm25">2.2 BM25</a></li>
+        <li><a href="#23-倒数排名融合">2.3 倒数排名融合</a></li>
+        <li><a href="#24-rerank">2.4 rerank</a></li>
+        <li><a href="#25-混合与返回">2.5 混合与返回</a></li>
+      </ul>
+    </li>
+    <li><a href="#3-评估和自优化">3. 评估和自优化</a>
+      <ul>
+        <li><a href="#31-评估指标">3.1 评估指标</a></li>
+        <li><a href="#32-agent自检索">3.2 agent自检索</a></li>
+        <li><a href="#33-知识更新">3.3 知识更新</a></li>
+      </ul>
+    </li>
+    <li><a href="#总结">总结</a></li>
+  </ul>
+</nav>
+
+
+
+
+
+
+
+    </div>
+  </aside>
+  
+ 
+  </div>
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

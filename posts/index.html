@@ -1,49 +1,73 @@
 <!DOCTYPE html>
-<html lang="zh-cn" dir="ltr">
+<html lang="zh-cn" dir="ltr"
+    data-theme="catppuccin-light"
+    data-layout="centered">
+
 <head>
-  <meta charset="UTF-8">
+  
+  <meta name="generator" content="Hugo 0.172.0">
+  <meta name="generator-theme" content="Book Theme: https://github.com/alex-shpak/hugo-book">
+
+
+
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content=" 正常事故 在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。 Super函数和mro算法 super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： Q&#39;s magic 前言 # Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用 Flask 源码阅读（1） : request的处理流程 前言 # 本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合ws 从零开始的python解释器（1） 最基础的字节码序列求值器的实现 JUC包AQS设计 基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充 斯科特杨的高效率方法 简单构建的可行提高效率体系 ">
+<meta name="description" content="2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#343a40">
-<meta name="color-scheme" content="light dark"><meta property="og:title" content="" />
-<meta property="og:description" content="learning and writing" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://b1indsight.github.io/posts/" /><meta property="og:image" content="https://b1indsight.github.io/images/og-featured.png" />
-<title>Posts | b1indsight</title>
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3440">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no"><meta property="og:url" content="https://b1indsight.github.io/posts/">
+	<meta property="og:site_name" content="b1indsight">
+	<meta property="og:title" content="b1indsight">
+	<meta property="og:description" content="2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="website">
+		<meta property="og:image" content="https://b1indsight.github.io/images/og-featured.png">
+
+
+	<meta itemprop="name" content="b1indsight">
+	<meta itemprop="description" content="2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
+	<meta itemprop="datePublished" content="2026-12-09T02:34:00+08:00">
+	<meta itemprop="dateModified" content="2026-12-09T02:34:00+08:00">
+	<meta itemprop="wordCount" content="51">
+	<meta itemprop="image" content="https://b1indsight.github.io/images/og-featured.png">
+
+<title>Posts • b1indsight</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
 <link rel="manifest" href="/manifest.json">
-<link rel="icon" href="/favicon.png" >
 <link rel="canonical" href="https://b1indsight.github.io/posts/">
-<link rel="stylesheet" href="/book.min.f8de3645fe00591b41524aee174e19edd98a22255a2930a0cdc82a94835ba387.css" integrity="sha256-&#43;N42Rf4AWRtBUkruF04Z7dmKIiVaKTCgzcgqlINbo4c=" crossorigin="anonymous">
-  <script defer src="/flexsearch.min.js"></script>
-  <script defer src="/zh.search.min.f0a0d51efc21da59a37a8ec2e2780e2f26d065ba7dd9400f634491df81bdc3a6.js" integrity="sha256-8KDVHvwh2lmjeo7C4ngOLybQZbp92UAPY0SR34G9w6Y=" crossorigin="anonymous"></script>
-<link rel="alternate" type="application/rss+xml" href="https://b1indsight.github.io/posts/index.xml" title="b1indsight" />
-<!--
-Made with Book Theme
-https://github.com/alex-shpak/hugo-book
--->
+<link rel="stylesheet" href="/book.min.744580663b76732a2e0d75f87cbd539117d0ba6f0564f993fe275aa1967a6766.css" integrity="sha256-dEWAZjt2cyouDXX4fL1TkRfQum8FZPmT/idaoZZ6Z2Y=" crossorigin="anonymous">
+
+
+<script type="module" src="/zh.search.min.bde27da20eb2204d60e6d0dc1896eb66b03bf33a861331b1837074f3675ecb6f.js" integrity="sha256-veJ9og6yIE1g5tDcGJbrZrA78zqGEzGxg3B082dey28=" crossorigin="anonymous"></script><link rel="alternate" type="application/rss+xml" href="https://b1indsight.github.io/posts/index.xml" title="" />
+
   
 </head>
-<body dir="ltr">
-  <input type="checkbox" class="hidden toggle" id="menu-control" />
-  <input type="checkbox" class="hidden toggle" id="toc-control" />
-  <main class="container flex">
-    <aside class="book-menu">
-      <div class="book-menu-content">
-        
+
+<body dir="ltr" class="book-kind-section book-type-posts">
+  <div class="book-container flex">
+    
+<aside class="book-menu" aria-label="Menu">
+  <div class="book-menu-content">
+    
   <nav>
-<h2 class="book-brand">
+<div class="book-brand">
   <a class="flex align-center" href="/"><span>b1indsight</span>
   </a>
-</h2>
-
-
-<div class="book-search">
-  <input type="text" id="book-search-input" placeholder="搜索" aria-label="搜索" maxlength="64" data-hotkeys="s/" />
-  <div class="book-search-spinner hidden"></div>
-  <ul id="book-search-results"></ul>
 </div>
 
+<div class="book-search hidden">
+  <input id="book-search-input" type="text" role="searchbox" enterkeyhint="search"
+    placeholder="搜索"
+    aria-label="搜索"
+    maxlength="64" />
+  <div class="book-search-spinner hidden"></div>
+  <ul id="book-search-results" aria-live="polite"></ul>
+</div>
+<script>document.querySelector(".book-search").classList.remove("hidden")</script>
 
 
 
@@ -52,12 +76,6 @@ https://github.com/alex-shpak/hugo-book
 
 
 
-
-
-
-  
-
-  
 
 
 
@@ -71,7 +89,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/" class="active">Posts</a>
+    <a href="/posts/" class="active">
+      Posts</a>
   
 
           
@@ -84,7 +103,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/normal_accident/" class="">正常事故</a>
+    <a href="/posts/2026_rag/" class="">
+      2026的RAG</a>
   
 
         </li>
@@ -97,7 +117,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/super_and_mro_algorithm/" class="">Super函数和mro算法</a>
+    <a href="/posts/normal_accident/" class="">
+      正常事故</a>
   
 
         </li>
@@ -110,7 +131,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/q_magic/" class="">Q&#39;s magic</a>
+    <a href="/posts/super_and_mro_algorithm/" class="">
+      Super函数和mro算法</a>
   
 
         </li>
@@ -123,7 +145,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/read_flask_source_code_1/" class="">Flask 源码阅读（1） : request的处理流程</a>
+    <a href="/posts/q_magic/" class="">
+      Q&#39;s magic</a>
   
 
         </li>
@@ -136,7 +159,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/from_zero_to_a_python_interpreter_1/" class="">从零开始的python解释器（1）</a>
+    <a href="/posts/read_flask_source_code_1/" class="">
+      Flask 源码阅读（1） : request的处理流程</a>
   
 
         </li>
@@ -149,7 +173,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/juc_aqs/" class="">JUC包AQS设计</a>
+    <a href="/posts/from_zero_to_a_python_interpreter_1/" class="">
+      从零开始的python解释器（1）</a>
   
 
         </li>
@@ -162,7 +187,22 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/effecient_method_of_scotty/" class="">斯科特杨的高效率方法</a>
+    <a href="/posts/juc_aqs/" class="">
+      JUC包AQS设计</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/effecient_method_of_scotty/" class="">
+      斯科特杨的高效率方法</a>
   
 
         </li>
@@ -180,7 +220,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/about/" class="">About</a>
+    <a href="/about/" class="">
+      About</a>
   
 
         </li>
@@ -198,22 +239,8 @@ https://github.com/alex-shpak/hugo-book
 
 
 
-  
-<ul>
-  
-  <li>
-    <a href="https://github.com/b1indsight"  target="_blank" rel="noopener">
-        github
-      </a>
-  </li>
-  
-  <li>
-    <a href="/tags/"  target="_blank" rel="noopener">
-        Tags
-      </a>
-  </li>
-  
-</ul>
+<ul><li><a href="https://github.com/b1indsight" title="Github" target="_blank" rel="noopener">Github</a></li><li><a href="/tags/" title="Tags">Tags</a></li></ul>
+
 
 
 
@@ -228,120 +255,89 @@ https://github.com/alex-shpak/hugo-book
   <script>(function(){var e=document.querySelector("aside .book-menu-content");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
 
 
+
+  </div>
+</aside>
  
-      </div>
-    </aside>
 
-    <div class="book-page">
-      <header class="book-header">
-        
-  <div class="flex align-center justify-between">
-  <label for="menu-control">
-    <img src="/svg/menu.svg" class="book-icon" alt="Menu" />
+    <header class="book-header hidden">
+      
+  <div class="flex align-center justify-between gap">
+  <input type="checkbox" class="toggle" id="menu-control" />
+  <label for="menu-control" aria-label="Menu">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#menu"></use></svg>
   </label>
 
-  <strong>Posts</strong>
-
-  <label for="toc-control">
-    
-    <img src="/svg/toc.svg" class="book-icon" alt="Table of Contents" />
-    
-  </label>
+  <div class="book-brand">
+  <a class="flex align-center" href="/"><span>b1indsight</span>
+  </a>
 </div>
 
 
   
-  <aside class="hidden clearfix">
-    
-  <nav>
-  <ul>
+  <input type="checkbox" class="toggle" id="toc-control" />
+  <label for="toc-control" aria-label="Table of Contents">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#toc"></use></svg>
+  </label>
   
-    
-    <li class="book-section-flat">
-      <strong>Categories</strong>
-      <ul>
-      
-        <li class="flex justify-between">
-          <a href="/categories/%E9%9A%8F%E4%BE%BF%E5%86%99%E5%86%99/">随便写写</a>
-          <span>1</span>
-        </li>
-      
-        <li class="flex justify-between">
-          <a href="/categories/python%E5%85%B6%E4%BB%96%E6%96%87%E7%AB%A0/">Python其他文章</a>
-          <span>2</span>
-        </li>
-      
-        <li class="flex justify-between">
-          <a href="/categories/flask-%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB/">Flask 源码阅读</a>
-          <span>1</span>
-        </li>
-      
-        <li class="flex justify-between">
-          <a href="/categories/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84python%E8%A7%A3%E9%87%8A%E5%99%A8/">从零开始的python解释器</a>
-          <span>1</span>
-        </li>
-      
-        <li class="flex justify-between">
-          <a href="/categories/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/">学习方法</a>
-          <span>1</span>
-        </li>
-      
-      </ul>
-    </li>
-    
-  
-    
-    <li class="book-section-flat">
-      <strong>Tags</strong>
-      <ul>
-      
-        <li class="flex justify-between">
-          <a href="/tags/python/">Python</a>
-          <span>4</span>
-        </li>
-      
-        <li class="flex justify-between">
-          <a href="/tags/flask/">Flask</a>
-          <span>1</span>
-        </li>
-      
-        <li class="flex justify-between">
-          <a href="/tags/python-interpreter/">Python Interpreter</a>
-          <span>1</span>
-        </li>
-      
-        <li class="flex justify-between">
-          <a href="/tags/java/">JAVA</a>
-          <span>1</span>
-        </li>
-      
-      </ul>
-    </li>
-    
-  
-  </ul>
-</nav>
+</div>
 
-
-  </aside>
-  
  
-      </header>
+    </header>
+
+    <main class="book-page">
+      
+      
+
 
       
-      
   
-  <article class="markdown book-post">
+  <article class="book-post markdown">
+    <h2>
+      <a href="/posts/2026_rag/">2026的RAG</a>
+    </h2>
+    <div class="book-post-container flex gap">
+      <div>
+        
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>十二月 9, 2026</span>
+  </a>
+
+
+
+  
+
+  
+  <div class="text-small">
+    
+      <a href="/tags/rag/">RAG</a>, 
+      <a href="/tags/%E6%A3%80%E7%B4%A2/">检索</a>, 
+      <a href="/tags/llm/">LLM</a>
+  </div>
+  
+
+
+        <div class="book-post-content markdown-inner"><p>2023-2024年我大约在@jiayuan的devv.ai上花了大约300$，因为我当时认为相比于大多数人看好的Perplexity来说，作为一个以在线搜索为主的问答AI工具，devv对RAG做了一些非常正确的选择，使得它成为了一个更好的AI搜索工具。简单的说有下面的几点。</p></div>
+      </div></div>
+  </article>
+  
+  <article class="book-post markdown">
     <h2>
       <a href="/posts/normal_accident/">正常事故</a>
     </h2>
-    
-  <h5>August 10, 2023</h5>
+    <div class="book-post-container flex gap">
+      <div>
+        
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>八月 10, 2023</span>
+  </a>
 
 
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/categories/%E9%9A%8F%E4%BE%BF%E5%86%99%E5%86%99/">随便写写</a>
   </div>
@@ -350,96 +346,114 @@ https://github.com/alex-shpak/hugo-book
   
 
 
-
-
-    <p>在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的
-        <a href="/posts/normal_accident/">...</a>
-      
-    </p>
+        <div class="book-post-content markdown-inner"><p>在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。</p></div>
+      </div></div>
   </article>
   
-  <article class="markdown book-post">
+  <article class="book-post markdown">
     <h2>
       <a href="/posts/super_and_mro_algorithm/">Super函数和mro算法</a>
     </h2>
-    
-  <h5>March 2, 2022</h5>
+    <div class="book-post-container flex gap">
+      <div>
+        
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>三月 2, 2022</span>
+  </a>
 
 
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/categories/python%E5%85%B6%E4%BB%96%E6%96%87%E7%AB%A0/">Python其他文章</a>
   </div>
   
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/tags/python/">Python</a>
   </div>
   
 
 
-
-
-    <p>super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分：
-        <a href="/posts/super_and_mro_algorithm/">...</a>
-      
-    </p>
+        <div class="book-post-content markdown-inner"><p><code>super()</code>作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作<code>super()</code>的一个考古，主要包括以下几个部分：</p>
+<ul>
+<li><code>super()</code>的定义和用法</li>
+<li>构造<code>__mro__</code>属性中类继承顺序线性化的算法</li>
+<li>提供了一个<code>super()</code>的简单实现</li>
+</ul>
+<h2 id="super的定义和用法"><code>super()</code>的定义和用法<a class="anchor" href="#super%e7%9a%84%e5%ae%9a%e4%b9%89%e5%92%8c%e7%94%a8%e6%b3%95" aria-label="Link"></a></h2>
+<p>首先提供一个<code>super(type, object-or-type)</code>的定义：</p></div>
+      </div></div>
   </article>
   
-  <article class="markdown book-post">
+  <article class="book-post markdown">
     <h2>
       <a href="/posts/q_magic/">Q&#39;s magic</a>
     </h2>
-    
-  <h5>September 20, 2020</h5>
+    <div class="book-post-container flex gap">
+      <div>
+        
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>九月 20, 2020</span>
+  </a>
 
 
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/categories/python%E5%85%B6%E4%BB%96%E6%96%87%E7%AB%A0/">Python其他文章</a>
   </div>
   
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/tags/python/">Python</a>
   </div>
   
 
 
-
-
-    <p>前言 # Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用
-        <a href="/posts/q_magic/">...</a>
-      
-    </p>
+        <div class="book-post-content markdown-inner"><h2 id="前言">前言<a class="anchor" href="#%e5%89%8d%e8%a8%80" aria-label="Link"></a></h2>
+<p>Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种：</p>
+<ol>
+<li>
+<p><code>import q</code>之后， 使用<code>q(value)</code>来 print value 的值，或是使用<code>q/value</code>， 或者<code>q|value</code>，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值</p>
+</li>
+<li>
+<p>在函数定义前加<code>@q</code>的修饰器,可以print 函数参数，返回值，运行时间等信息
+本文用来展示q这个库是如何在 …</p></li></ol></div>
+      </div></div>
   </article>
   
-  <article class="markdown book-post">
+  <article class="book-post markdown">
     <h2>
       <a href="/posts/read_flask_source_code_1/">Flask 源码阅读（1） : request的处理流程</a>
     </h2>
-    
-  <h5>August 2, 2020</h5>
+    <div class="book-post-container flex gap">
+      <div>
+        
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>八月 2, 2020</span>
+  </a>
 
 
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/categories/flask-%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB/">Flask 源码阅读</a>
   </div>
   
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/tags/python/">Python</a>, 
       <a href="/tags/flask/">Flask</a>
@@ -447,32 +461,34 @@ https://github.com/alex-shpak/hugo-book
   
 
 
-
-
-    <p>前言 # 本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合ws
-        <a href="/posts/read_flask_source_code_1/">...</a>
-      
-    </p>
+        <div class="book-post-content markdown-inner"><h2 id="前言">前言<a class="anchor" href="#%e5%89%8d%e8%a8%80" aria-label="Link"></a></h2>
+<p>本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。</p></div>
+      </div></div>
   </article>
   
-  <article class="markdown book-post">
+  <article class="book-post markdown">
     <h2>
       <a href="/posts/from_zero_to_a_python_interpreter_1/">从零开始的python解释器（1）</a>
     </h2>
-    
-  <h5>June 17, 2020</h5>
+    <div class="book-post-container flex gap">
+      <div>
+        
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>六月 17, 2020</span>
+  </a>
 
 
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/categories/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84python%E8%A7%A3%E9%87%8A%E5%99%A8/">从零开始的python解释器</a>
   </div>
   
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/tags/python/">Python</a>, 
       <a href="/tags/python-interpreter/">Python Interpreter</a>
@@ -480,52 +496,86 @@ https://github.com/alex-shpak/hugo-book
   
 
 
-
-
-    <p>单条字节码的解释运行 # 反编译字节码 # python 字节码形式可以用dis.dis()来反编译code object来获得，先考虑一段简单的python代码
-        <a href="/posts/from_zero_to_a_python_interpreter_1/">...</a>
-      
-    </p>
+        <div class="book-post-content markdown-inner"><h2 id="单条字节码的解释运行">单条字节码的解释运行<a class="anchor" href="#%e5%8d%95%e6%9d%a1%e5%ad%97%e8%8a%82%e7%a0%81%e7%9a%84%e8%a7%a3%e9%87%8a%e8%bf%90%e8%a1%8c" aria-label="Link"></a></h2>
+<h3 id="反编译字节码">反编译字节码<a class="anchor" href="#%e5%8f%8d%e7%bc%96%e8%af%91%e5%ad%97%e8%8a%82%e7%a0%81" aria-label="Link"></a></h3>
+<p>python 字节码形式可以用<code>dis.dis()</code>来反编译code object来获得，先考虑一段简单的python代码:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>a <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>b <span style="color:#f92672">=</span> a <span style="color:#f92672">+</span> <span style="color:#ae81ff">1</span></span></span></code></pre></div><p>反编译之后是：
+<img src="https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fb1indsight%2FQSbuQtX8Ay.png?alt=media&amp;token=e2261049-5c88-4308-99ea-70f6fc57dd76" alt="dis.dis(code)" /></p>
+<p>可见字节码拥有2Byte长度，前半部分用来标识字节码，后半是参数。其中字节码的参数仅用来标识字节码参数的位置，而不是参数本身。</p></div>
+      </div></div>
   </article>
   
-  <article class="markdown book-post">
+  <article class="book-post markdown">
     <h2>
       <a href="/posts/juc_aqs/">JUC包AQS设计</a>
     </h2>
-    
-  <h5>May 1, 2020</h5>
+    <div class="book-post-container flex gap">
+      <div>
+        
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>五月 1, 2020</span>
+  </a>
 
 
 
   
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/tags/java/">JAVA</a>
   </div>
   
 
 
-
-
-    <p>为什么需要AQS JUC包中提供了一系列的同步器，这些同步器都有以下基本功能 内部同步状态的管理 内部同步状态的设置 使一个线程被阻塞 使线程被其他线
-        <a href="/posts/juc_aqs/">...</a>
-      
-    </p>
+        <div class="book-post-content markdown-inner"><ul>
+<li>为什么需要AQS
+<ul>
+<li>JUC包中提供了一系列的同步器，这些同步器都有以下基本功能
+<ul>
+<li>内部同步状态的管理</li>
+<li>内部同步状态的设置
+<ul>
+<li>使一个线程被阻塞</li>
+<li>使线程被其他线程唤醒</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>几乎任何一个同步器都可以用来设计其他的同步器，因此将共有部分抽象并设计框架成为一个符合直觉的需求</li>
+</ul>
+</li>
+<li>AQS设计需求
+<ul>
+<li>功能目标
+<ul>
+<li>基本方法，Acquire和Release</li>
+<li>阻塞和非阻塞操作</li>
+<li>可选的超时设置</li>
+<li>通过中断实现的任务取消，通常是分为两个版本，一个 acquire 可取消，而另一个不可以</li>
+<li>独占与非独占模式</li>
+<li>监控形式的 …</li></ul></li></ul></li></ul></div>
+      </div></div>
   </article>
   
-  <article class="markdown book-post">
+  <article class="book-post markdown">
     <h2>
       <a href="/posts/effecient_method_of_scotty/">斯科特杨的高效率方法</a>
     </h2>
-    
-  <h5>May 5, 2019</h5>
+    <div class="book-post-container flex gap">
+      <div>
+        
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>五月 5, 2019</span>
+  </a>
 
 
 
   
-  <div>
+  <div class="text-small">
     
       <a href="/categories/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/">学习方法</a>
   </div>
@@ -534,15 +584,19 @@ https://github.com/alex-shpak/hugo-book
   
 
 
-
-
-    <p>在阅读了Scoltt Yang的几本关于高效率的书之后，总结并试着运用了一些关于高效率的方法，在这里做一些总结。 日/周目标清单 # 建立一个周目标
-        <a href="/posts/effecient_method_of_scotty/">...</a>
-      
-    </p>
+        <div class="book-post-content markdown-inner"><p>在阅读了Scoltt Yang的几本关于高效率的书之后，总结并试着运用了一些关于高效率的方法，在这里做一些总结。</p>
+<h3 id="日周目标清单">日/周目标清单<a class="anchor" href="#%e6%97%a5%e5%91%a8%e7%9b%ae%e6%a0%87%e6%b8%85%e5%8d%95" aria-label="Link"></a></h3>
+<ol>
+<li>
+<p>建立一个周目标清单，并在每天开始的时候将清单中的一些任务添加到日目标清单中。</p>
+</li>
+<li>
+<p>每天日目标清单中的主要工作应该不超过3个，可以让你分配主要的精力在这些任务上面。（这条原则来自于《精力管理》）</p>
+</li>
+<li>
+<p>在做完清单中的所有项之后立刻开始休息，即使你仅使用了3个小时就完成了今天的任务，也要避免继续添加今天的任务，正如我们在小时候会有即使做完作业也会被父母继续添加任务这样的经历，我们 …</p></li></ol></div>
+      </div></div>
   </article>
-  
-
   
  
       
@@ -550,24 +604,14 @@ https://github.com/alex-shpak/hugo-book
       <footer class="book-footer">
         
   <div class="flex flex-wrap justify-between">
-
-
-
-
-
+  <span>
+  </span>
+  
+  <span>
+  </span>
 </div>
-
-
-
-  <script>(function(){function e(e){const t=window.getSelection(),n=document.createRange();n.selectNodeContents(e),t.removeAllRanges(),t.addRange(n)}document.querySelectorAll("pre code").forEach(t=>{t.addEventListener("click",function(){if(window.getSelection().toString())return;e(t.parentElement),navigator.clipboard&&navigator.clipboard.writeText(t.parentElement.textContent)})})})()</script>
-
-
  
         
-<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "628237ae497b43aea84d25eaafd3daf8"}'></script>
-      </footer>
-
-      
   
   <div class="book-comments"><script src="https://utteranc.es/client.js"
         repo="b1indsight/b1indsight.github.io"
@@ -578,43 +622,54 @@ https://github.com/alex-shpak/hugo-book
 </script></div>
   
  
+        
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "628237ae497b43aea84d25eaafd3daf8"}'></script>
+        
+  
+ 
+        
+  
+    <script>(function(){document.querySelectorAll("pre:has(code)").forEach(e=>{e.addEventListener("click",e.focus),e.addEventListener("copy",function(t){if(t.preventDefault(),navigator.clipboard){const t=window.getSelection().toString()||e.textContent;navigator.clipboard.writeText(t)}})})})()</script>
+  
 
-      <label for="menu-control" class="hidden book-menu-overlay"></label>
-    </div>
+      </footer>
+
+      <label for="menu-control" class="hidden book-menu-overlay" aria-hidden="true"></label>
+    </main>
 
     
-    <aside class="book-toc">
-      <div class="book-toc-content">
-        
+<aside class="book-toc">
+  <div class="book-toc-content">
+    
   <nav>
   <ul>
   
     
     <li class="book-section-flat">
-      <strong>Categories</strong>
+      <a>Categories</a>
       <ul>
       
-        <li class="flex justify-between">
+        <li class="flex align-center">
           <a href="/categories/%E9%9A%8F%E4%BE%BF%E5%86%99%E5%86%99/">随便写写</a>
           <span>1</span>
         </li>
       
-        <li class="flex justify-between">
+        <li class="flex align-center">
           <a href="/categories/python%E5%85%B6%E4%BB%96%E6%96%87%E7%AB%A0/">Python其他文章</a>
           <span>2</span>
         </li>
       
-        <li class="flex justify-between">
+        <li class="flex align-center">
           <a href="/categories/flask-%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB/">Flask 源码阅读</a>
           <span>1</span>
         </li>
       
-        <li class="flex justify-between">
+        <li class="flex align-center">
           <a href="/categories/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84python%E8%A7%A3%E9%87%8A%E5%99%A8/">从零开始的python解释器</a>
           <span>1</span>
         </li>
       
-        <li class="flex justify-between">
+        <li class="flex align-center">
           <a href="/categories/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/">学习方法</a>
           <span>1</span>
         </li>
@@ -625,25 +680,40 @@ https://github.com/alex-shpak/hugo-book
   
     
     <li class="book-section-flat">
-      <strong>Tags</strong>
+      <a>Tags</a>
       <ul>
       
-        <li class="flex justify-between">
+        <li class="flex align-center">
+          <a href="/tags/llm/">LLM</a>
+          <span>1</span>
+        </li>
+      
+        <li class="flex align-center">
+          <a href="/tags/rag/">RAG</a>
+          <span>1</span>
+        </li>
+      
+        <li class="flex align-center">
+          <a href="/tags/%E6%A3%80%E7%B4%A2/">检索</a>
+          <span>1</span>
+        </li>
+      
+        <li class="flex align-center">
           <a href="/tags/python/">Python</a>
           <span>4</span>
         </li>
       
-        <li class="flex justify-between">
+        <li class="flex align-center">
           <a href="/tags/flask/">Flask</a>
           <span>1</span>
         </li>
       
-        <li class="flex justify-between">
+        <li class="flex align-center">
           <a href="/tags/python-interpreter/">Python Interpreter</a>
           <span>1</span>
         </li>
       
-        <li class="flex justify-between">
+        <li class="flex align-center">
           <a href="/tags/java/">JAVA</a>
           <span>1</span>
         </li>
@@ -655,15 +725,25 @@ https://github.com/alex-shpak/hugo-book
   </ul>
 </nav>
 
+
+  </div>
+</aside>
  
-      </div>
-    </aside>
-    
-  </main>
+  </div>
 
   
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -1,61 +1,73 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>b1indsight</title>
-    <link>https://b1indsight.github.io/posts/</link>
-    <description>Recent content on b1indsight</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Aug 2023 00:45:00 +0800</lastBuildDate>
-    <atom:link href="https://b1indsight.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>正常事故</title>
-      <link>https://b1indsight.github.io/posts/normal_accident/</link>
-      <pubDate>Thu, 10 Aug 2023 00:45:00 +0800</pubDate>
-      <guid>https://b1indsight.github.io/posts/normal_accident/</guid>
-      <description>在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的</description>
-    </item>
-    <item>
-      <title>Super函数和mro算法</title>
-      <link>https://b1indsight.github.io/posts/super_and_mro_algorithm/</link>
-      <pubDate>Wed, 02 Mar 2022 22:03:50 +0800</pubDate>
-      <guid>https://b1indsight.github.io/posts/super_and_mro_algorithm/</guid>
-      <description>super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分：</description>
-    </item>
-    <item>
-      <title>Q&#39;s magic</title>
-      <link>https://b1indsight.github.io/posts/q_magic/</link>
-      <pubDate>Sun, 20 Sep 2020 17:05:31 +0800</pubDate>
-      <guid>https://b1indsight.github.io/posts/q_magic/</guid>
-      <description>前言 # Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用</description>
-    </item>
-    <item>
-      <title>Flask 源码阅读（1） : request的处理流程</title>
-      <link>https://b1indsight.github.io/posts/read_flask_source_code_1/</link>
-      <pubDate>Sun, 02 Aug 2020 21:11:42 +0800</pubDate>
-      <guid>https://b1indsight.github.io/posts/read_flask_source_code_1/</guid>
-      <description>前言 # 本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合ws</description>
-    </item>
-    <item>
-      <title>从零开始的python解释器（1）</title>
-      <link>https://b1indsight.github.io/posts/from_zero_to_a_python_interpreter_1/</link>
-      <pubDate>Wed, 17 Jun 2020 00:00:00 +0000</pubDate>
-      <guid>https://b1indsight.github.io/posts/from_zero_to_a_python_interpreter_1/</guid>
-      <description>单条字节码的解释运行 # 反编译字节码 # python 字节码形式可以用dis.dis()来反编译code object来获得，先考虑一段简单的python代码</description>
-    </item>
-    <item>
-      <title>JUC包AQS设计</title>
-      <link>https://b1indsight.github.io/posts/juc_aqs/</link>
-      <pubDate>Fri, 01 May 2020 16:27:50 +0800</pubDate>
-      <guid>https://b1indsight.github.io/posts/juc_aqs/</guid>
-      <description>为什么需要AQS JUC包中提供了一系列的同步器，这些同步器都有以下基本功能 内部同步状态的管理 内部同步状态的设置 使一个线程被阻塞 使线程被其他线</description>
-    </item>
-    <item>
-      <title>斯科特杨的高效率方法</title>
-      <link>https://b1indsight.github.io/posts/effecient_method_of_scotty/</link>
-      <pubDate>Sun, 05 May 2019 16:27:50 +0800</pubDate>
-      <guid>https://b1indsight.github.io/posts/effecient_method_of_scotty/</guid>
-      <description>在阅读了Scoltt Yang的几本关于高效率的书之后，总结并试着运用了一些关于高效率的方法，在这里做一些总结。 日/周目标清单 # 建立一个周目标</description>
-    </item>
-  </channel>
+	<channel>
+		<title>b1indsight</title>
+		<link>https://b1indsight.github.io/posts/</link>
+		<description>Recent content on b1indsight</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 09 Dec 2026 02:34:00 +0800</lastBuildDate>
+		
+			<atom:link href="https://b1indsight.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2026的RAG</title>
+				<link>https://b1indsight.github.io/posts/2026_rag/</link>
+				<pubDate>Wed, 09 Dec 2026 02:34:00 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/2026_rag/</guid>
+				<description>&lt;p&gt;2023-2024年我大约在@jiayuan的devv.ai上花了大约300$，因为我当时认为相比于大多数人看好的Perplexity来说，作为一个以在线搜索为主的问答AI工具，devv对RAG做了一些非常正确的选择，使得它成为了一个更好的AI搜索工具。简单的说有下面的几点。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>正常事故</title>
+				<link>https://b1indsight.github.io/posts/normal_accident/</link>
+				<pubDate>Thu, 10 Aug 2023 00:45:00 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/normal_accident/</guid>
+				<description>&lt;p&gt;在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Super函数和mro算法</title>
+				<link>https://b1indsight.github.io/posts/super_and_mro_algorithm/</link>
+				<pubDate>Wed, 02 Mar 2022 22:03:50 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/super_and_mro_algorithm/</guid>
+				<description>&lt;p&gt;&lt;code&gt;super()&lt;/code&gt;作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作&lt;code&gt;super()&lt;/code&gt;的一个考古，主要包括以下几个部分：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;super()&lt;/code&gt;的定义和用法&lt;/li&gt;&#xA;&lt;li&gt;构造&lt;code&gt;__mro__&lt;/code&gt;属性中类继承顺序线性化的算法&lt;/li&gt;&#xA;&lt;li&gt;提供了一个&lt;code&gt;super()&lt;/code&gt;的简单实现&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;super的定义和用法&#34;&gt;&lt;code&gt;super()&lt;/code&gt;的定义和用法&lt;a class=&#34;anchor&#34; href=&#34;#super%e7%9a%84%e5%ae%9a%e4%b9%89%e5%92%8c%e7%94%a8%e6%b3%95&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;首先提供一个&lt;code&gt;super(type, object-or-type)&lt;/code&gt;的定义：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Q&#39;s magic</title>
+				<link>https://b1indsight.github.io/posts/q_magic/</link>
+				<pubDate>Sun, 20 Sep 2020 17:05:31 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/q_magic/</guid>
+				<description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;a class=&#34;anchor&#34; href=&#34;#%e5%89%8d%e8%a8%80&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种：&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;code&gt;import q&lt;/code&gt;之后， 使用&lt;code&gt;q(value)&lt;/code&gt;来 print value 的值，或是使用&lt;code&gt;q/value&lt;/code&gt;， 或者&lt;code&gt;q|value&lt;/code&gt;，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;在函数定义前加&lt;code&gt;@q&lt;/code&gt;的修饰器,可以print 函数参数，返回值，运行时间等信息&#xA;本文用来展示q这个库是如何在300+行代码的篇幅下，完成这样的功能的。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>Flask 源码阅读（1） : request的处理流程</title>
+				<link>https://b1indsight.github.io/posts/read_flask_source_code_1/</link>
+				<pubDate>Sun, 02 Aug 2020 21:11:42 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/read_flask_source_code_1/</guid>
+				<description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;a class=&#34;anchor&#34; href=&#34;#%e5%89%8d%e8%a8%80&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>从零开始的python解释器（1）</title>
+				<link>https://b1indsight.github.io/posts/from_zero_to_a_python_interpreter_1/</link>
+				<pubDate>Wed, 17 Jun 2020 00:00:00 +0000</pubDate>
+				<guid>https://b1indsight.github.io/posts/from_zero_to_a_python_interpreter_1/</guid>
+				<description>&lt;h2 id=&#34;单条字节码的解释运行&#34;&gt;单条字节码的解释运行&lt;a class=&#34;anchor&#34; href=&#34;#%e5%8d%95%e6%9d%a1%e5%ad%97%e8%8a%82%e7%a0%81%e7%9a%84%e8%a7%a3%e9%87%8a%e8%bf%90%e8%a1%8c&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;h3 id=&#34;反编译字节码&#34;&gt;反编译字节码&lt;a class=&#34;anchor&#34; href=&#34;#%e5%8f%8d%e7%bc%96%e8%af%91%e5%ad%97%e8%8a%82%e7%a0%81&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;python 字节码形式可以用&lt;code&gt;dis.dis()&lt;/code&gt;来反编译code object来获得，先考虑一段简单的python代码:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;a &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;b &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; a &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;反编译之后是：&#xA;&lt;img src=&#34;https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fb1indsight%2FQSbuQtX8Ay.png?alt=media&amp;amp;token=e2261049-5c88-4308-99ea-70f6fc57dd76&#34; alt=&#34;dis.dis(code)&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;可见字节码拥有2Byte长度，前半部分用来标识字节码，后半是参数。其中字节码的参数仅用来标识字节码参数的位置，而不是参数本身。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JUC包AQS设计</title>
+				<link>https://b1indsight.github.io/posts/juc_aqs/</link>
+				<pubDate>Fri, 01 May 2020 16:27:50 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/juc_aqs/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;为什么需要AQS&#xA;&lt;ul&gt;&#xA;&lt;li&gt;JUC包中提供了一系列的同步器，这些同步器都有以下基本功能&#xA;&lt;ul&gt;&#xA;&lt;li&gt;内部同步状态的管理&lt;/li&gt;&#xA;&lt;li&gt;内部同步状态的设置&#xA;&lt;ul&gt;&#xA;&lt;li&gt;使一个线程被阻塞&lt;/li&gt;&#xA;&lt;li&gt;使线程被其他线程唤醒&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;几乎任何一个同步器都可以用来设计其他的同步器，因此将共有部分抽象并设计框架成为一个符合直觉的需求&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;AQS设计需求&#xA;&lt;ul&gt;&#xA;&lt;li&gt;功能目标&#xA;&lt;ul&gt;&#xA;&lt;li&gt;基本方法，Acquire和Release&lt;/li&gt;&#xA;&lt;li&gt;阻塞和非阻塞操作&lt;/li&gt;&#xA;&lt;li&gt;可选的超时设置&lt;/li&gt;&#xA;&lt;li&gt;通过中断实现的任务取消，通常是分为两个版本，一个 acquire 可取消，而另一个不可以&lt;/li&gt;&#xA;&lt;li&gt;独占与非独占模式&lt;/li&gt;&#xA;&lt;li&gt;监控形式的await/signal 操作&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;性能目标&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;img src=&#34;https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fb1indsight%2FGClYdJQyqH?alt=media&amp;amp;token=94fddedf-4b05-4a05-8509-14aa630410f4&#34; alt=&#34;&#34; /&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;AQS结构&#xA;&lt;ul&gt;&#xA;&lt;li&gt;acquire和release&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-acquire:&#34; data-lang=&#34;acquire:&#34;&gt;  while (synchronization state does not allow acquire) {&#xD;&#xA;      enqueue current thread if not already queued;&#xD;&#xA;      possibly block current thread;&#xD;&#xA;  }&#xD;&#xA;  dequeue current thread if it was queued;&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-release:&#34; data-lang=&#34;release:&#34;&gt;  update synchronization state;&#xD;&#xA;  if (state may permit a blocked thread to acquire)&#xD;&#xA;      unblock one or more queued threads;&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;同步状态的原子性管理&#xA;&lt;ul&gt;&#xA;&lt;li&gt;AQS使用了一个32位int保存state，并提供&lt;code&gt;getState&lt;/code&gt;, &lt;code&gt;setState&lt;/code&gt;, 和&lt;code&gt;compareAndSet&lt;/code&gt;来读取和操作&lt;/li&gt;&#xA;&lt;li&gt;在CyclingBarrier中使用了64位state， 因此利用了锁来完成原子性操作&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;线程的阻塞与解除阻塞&#xA;&lt;ul&gt;&#xA;&lt;li&gt;通过JUCLockSupport park和unpark来控制阻塞和feizuse&lt;/li&gt;&#xA;&lt;li&gt;park是基于线程设置的，而不是基于同步器&lt;/li&gt;&#xA;&lt;li&gt;unpark是没有计数的，因此可能有多余的unpark附在线程上&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;队列的管理&#xA;&lt;ul&gt;&#xA;&lt;li&gt;阻塞队列采用严格的FIFO链表队列，使用了变体的CLH锁。&#xA;&lt;ul&gt;&#xA;&lt;li&gt;为解决取消和超时功能，待选MCS锁变体&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;img src=&#34;https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fb1indsight%2FJyxNDXHojl?alt=media&amp;amp;token=735980c0-8bc6-4c36-8d67-ecfd7992de20&#34; alt=&#34;&#34; /&gt;&lt;/li&gt;&#xA;&lt;li&gt;节点通过自旋和CAS操作插入，每个节点状态被保存在它的前驱，因此自旋阻塞类似&lt;code&gt;while(node.pred.state != release);&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;CLH锁的优点在于节点的入队与出队总是快速， 无障碍且无锁的，而且由于每个节点的状态保持在前驱，使得修改节点可以分散进行；&lt;/li&gt;&#xA;&lt;li&gt;一个节点的前驱修改其状态，他的后继在下一次自旋时即会发现状态的改变，在阻塞队列中，则需要前驱节点去显式的唤醒（即unpark。&#xA;&lt;ul&gt;&#xA;&lt;li&gt;其中节点的next的仅为一种优化，这个队列是由prev所链接的，由于缺少应用于双向列表的CAS操作，next仅仅是直接赋值的。因此在唤醒时使用next来找到需要唤醒的节点，next不存在也并不能证明后继不存在，需要由tail前溯来确认。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;节点在前驱中的状态是用于控制阻塞而不是自旋，在同步器中，线程仅在&lt;code&gt;tryAcquire&lt;/code&gt;返回&lt;code&gt;true&lt;/code&gt;时才在&lt;code&gt;acquire&lt;/code&gt;返回。&lt;/li&gt;&#xA;&lt;li&gt;活动线程在队首时，仅允许&lt;code&gt;tryAcquire&lt;/code&gt;来获取锁，也可能&lt;code&gt;Acquire&lt;/code&gt;失败而重新堵塞，此时是通过检查前驱是否为head来确认解除许可。取消状态也必须在状态位实现，因此单bit的release位并不够。&lt;/li&gt;&#xA;&lt;li&gt;设置状态同时可以避免多余的park和unpark，在线程park前，设置signal位并检查同步状态和节点状态。线程release时重置状态，这样显性的标识状态可以避免多次阻塞及引入多次冲突的开销。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;Acquire操作&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;  if (!tryAcquire(arg)) {&#xD;&#xA;      node = create and enqueue new node;&#xD;&#xA;      pred = node&amp;#39;s effective predecessor;&#xD;&#xA;  while (pred is not head node || !tryAcquire(arg)) {&#xD;&#xA;      if (pred&amp;#39;s signal bit is set)&#xD;&#xA;          park();&#xD;&#xA;      else&#xD;&#xA;          compareAndSet pred&amp;#39;s signal bit to true;&#xD;&#xA;      pred = node&amp;#39;s effective predecessor;&#xD;&#xA;  }&#xD;&#xA;  head = node;&#xD;&#xA;  }&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;release&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;  if (tryRelease(arg) &amp;amp;&amp;amp; head node&amp;#39;s signal bit is set) {&#xD;&#xA;      compareAndSet head&amp;#39;s signal bit to false;&#xD;&#xA;      unpark head&amp;#39;s successor, if one exists&#xD;&#xA;  }&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;条件队列&#xA;&lt;ul&gt;&#xA;&lt;li&gt;#TODO&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;AQS使用&#xA;&lt;ul&gt;&#xA;&lt;li&gt;AQS作为模板提供给子类，子类仅需要设置更新状态。在JUC包中的同步器使用了一个内部类来包装AQS，重写了tryAquire和tryRelease来控制同步。&lt;/li&gt;&#xA;&lt;li&gt;AQS提供了多个版本的Aquire和Release，包括超时和中断版本。并提供了tryAcquireShared来控制可重入的资源，方法通过返回值通知框架所剩资源状况，在release时框架通过级联来唤醒多个节点。&lt;/li&gt;&#xA;&lt;li&gt;公平与非公平功能：&#xA;&lt;ul&gt;&#xA;&lt;li&gt;在一些条件下，非公平的获取锁可以有效提高同步器吞吐量，而如果外来线程可以持续抢占锁则会造成队列中线程饥饿。&lt;/li&gt;&#xA;&lt;li&gt;FIFO队列在进入之前线程会调用tryAcquire方法，因此获得了一个与队头线程竞争的机会，从而可以实现公平与非公平的竞争，此时可以修改tryAcquire中对资源的请求次数来使其偏向外来线程；如果要实现严格的公平竞争，则可以通过添加约束，使线程只有入队才能调用tryAcquire。&#xA;&lt;ul&gt;&#xA;&lt;li&gt;一个比完全公平竞争优化的方法：在lock队列为空时，线程可以使用tryAcquire来获取锁，这样有一个线程可以不必入队获取到锁，得到性能的一点优化。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;Reference&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://gee.cs.oswego.edu/dl/papers/aqs.pdf&#34;&gt;http://gee.cs.oswego.edu/dl/papers/aqs.pdf&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.inoreader.com/article/3a9c6e78f01cc939-juc-aqs&#34;&gt;https://www.inoreader.com/article/3a9c6e78f01cc939-juc-aqs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>斯科特杨的高效率方法</title>
+				<link>https://b1indsight.github.io/posts/effecient_method_of_scotty/</link>
+				<pubDate>Sun, 05 May 2019 16:27:50 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/effecient_method_of_scotty/</guid>
+				<description>&lt;p&gt;在阅读了Scoltt Yang的几本关于高效率的书之后，总结并试着运用了一些关于高效率的方法，在这里做一些总结。&lt;/p&gt;&#xA;&lt;h3 id=&#34;日周目标清单&#34;&gt;日/周目标清单&lt;a class=&#34;anchor&#34; href=&#34;#%e6%97%a5%e5%91%a8%e7%9b%ae%e6%a0%87%e6%b8%85%e5%8d%95&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;建立一个周目标清单，并在每天开始的时候将清单中的一些任务添加到日目标清单中。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;每天日目标清单中的主要工作应该不超过3个，可以让你分配主要的精力在这些任务上面。（这条原则来自于《精力管理》）&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;在做完清单中的所有项之后立刻开始休息，即使你仅使用了3个小时就完成了今天的任务，也要避免继续添加今天的任务，正如我们在小时候会有即使做完作业也会被父母继续添加任务这样的经历，我们应当避免把日目标清单变成普通的todo-list，从而减少每天完成任务的动力。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;每周工作六天，在每周的最后一天不要设置任何需要大量精力的任务，为自己思考休息提供充足的空闲，给自己干涸的电池充满电。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+	</channel>
 </rss>

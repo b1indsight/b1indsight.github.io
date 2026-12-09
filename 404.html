@@ -1,53 +1,100 @@
 <!DOCTYPE html>
 <html lang="zh">
+<head>
+  
+  <meta name="generator" content="Hugo 0.172.0">
+  <meta name="generator-theme" content="Book Theme: https://github.com/alex-shpak/hugo-book">
 
-  <head>
-    <meta charset="UTF-8">
+
+
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#343a40">
-<meta name="color-scheme" content="light dark"><meta property="og:title" content="404 Page not found" />
-<meta property="og:description" content="learning and writing" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://b1indsight.github.io/404.html" /><meta property="og:image" content="https://b1indsight.github.io/images/og-featured.png" />
-<title>404 Page not found | b1indsight</title>
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3440">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no"><meta property="og:url" content="https://b1indsight.github.io/404.html">
+	<meta property="og:site_name" content="b1indsight">
+	<meta property="og:title" content="404 Page not found">
+	<meta property="og:description" content="learning and writing">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="website">
+		<meta property="og:image" content="https://b1indsight.github.io/images/og-featured.png">
+
+
+	<meta itemprop="name" content="404 Page not found">
+	<meta itemprop="description" content="learning and writing">
+	<meta itemprop="image" content="https://b1indsight.github.io/images/og-featured.png">
+
+<title>404 Page not found • b1indsight</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
 <link rel="manifest" href="/manifest.json">
-<link rel="icon" href="/favicon.png" >
 <link rel="canonical" href="https://b1indsight.github.io/404.html">
-<link rel="stylesheet" href="/book.min.f8de3645fe00591b41524aee174e19edd98a22255a2930a0cdc82a94835ba387.css" integrity="sha256-&#43;N42Rf4AWRtBUkruF04Z7dmKIiVaKTCgzcgqlINbo4c=" crossorigin="anonymous">
-  <script defer src="/flexsearch.min.js"></script>
-  <script defer src="/zh.search.min.f0a0d51efc21da59a37a8ec2e2780e2f26d065ba7dd9400f634491df81bdc3a6.js" integrity="sha256-8KDVHvwh2lmjeo7C4ngOLybQZbp92UAPY0SR34G9w6Y=" crossorigin="anonymous"></script>
-<!--
-Made with Book Theme
-https://github.com/alex-shpak/hugo-book
--->
-    
+<link rel="stylesheet" href="/book.min.744580663b76732a2e0d75f87cbd539117d0ba6f0564f993fe275aa1967a6766.css" integrity="sha256-dEWAZjt2cyouDXX4fL1TkRfQum8FZPmT/idaoZZ6Z2Y=" crossorigin="anonymous">
 
-    <style>
-      .not-found {
-        text-align: center;
-      }
-      .not-found h1 {
-        margin: .25em 0 0 0;
-        opacity: .25;
-        font-size: 40vmin;
-      }
-    </style>
-  </head>
 
-  <body>
-    <main class="flex justify-center not-found">
-      <div>
-        <h1>404</h1>
-        <h2>Page Not Found</h2>
-        <h3>
-          <a href="/">b1indsight</a>
-        </h3>
-      </div>
-    </main>
+<script type="module" src="/zh.search.min.bde27da20eb2204d60e6d0dc1896eb66b03bf33a861331b1837074f3675ecb6f.js" integrity="sha256-veJ9og6yIE1g5tDcGJbrZrA78zqGEzGxg3B082dey28=" crossorigin="anonymous"></script>
+  
 
-    
-  </body>
+  <style>
+    .not-found {
+      height: 100vh;
+      width: 100vw;
+    }
 
-  </html>
+    .not-found h1 {
+      font-size: 10vmin;
+      font-weight: lighter;
+      cursor: default;
+    }
+
+    .not-found h1 span {
+      display: inline-block;
+      transition: transform .2s ease-out, opacity .2s ease-out;
+    }
+
+    .not-found h1:hover span {
+      transition-duration: 1s;
+      transform: translate(var(--drift-x), var(--drift-y)) rotate(var(--rotate-end));
+      opacity: 0;
+    }
+
+    .not-found h1:hover span:nth-child(1) {
+      --drift-x: -1em;
+      --drift-y: 1em;
+      --rotate-end: -90deg;
+    }
+
+    .not-found h1:hover span:nth-child(2) {
+      --drift-x: -1em;
+      --drift-y: -2em;
+      --rotate-end: 45deg;
+    }
+
+    .not-found h1:hover span:nth-child(3) {
+      --drift-x: 3em;
+      --drift-y: 1em;
+      --rotate-end: 120deg;
+    }
+  </style>
+</head>
+
+<body class="not-found flex justify-center align-center">
+  <main class="text-center">
+    <h1>
+      <span>Page</span>
+      <span>Not</span>
+      <span>Found</span>
+    </h1>
+    <h3>
+      <a href="/">b1indsight</a>
+    </h3>
+  </main>
+
+  
+</body>
+
+</html>

@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Python其他文章 on b1indsight</title>
-    <link>https://b1indsight.github.io/categories/python%E5%85%B6%E4%BB%96%E6%96%87%E7%AB%A0/</link>
-    <description>Recent content in Python其他文章 on b1indsight</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Mar 2022 22:03:50 +0800</lastBuildDate>
-    <atom:link href="https://b1indsight.github.io/categories/python%E5%85%B6%E4%BB%96%E6%96%87%E7%AB%A0/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Super函数和mro算法</title>
-      <link>https://b1indsight.github.io/posts/super_and_mro_algorithm/</link>
-      <pubDate>Wed, 02 Mar 2022 22:03:50 +0800</pubDate>
-      <guid>https://b1indsight.github.io/posts/super_and_mro_algorithm/</guid>
-      <description>super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分：</description>
-    </item>
-    <item>
-      <title>Q&#39;s magic</title>
-      <link>https://b1indsight.github.io/posts/q_magic/</link>
-      <pubDate>Sun, 20 Sep 2020 17:05:31 +0800</pubDate>
-      <guid>https://b1indsight.github.io/posts/q_magic/</guid>
-      <description>前言 # Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Python其他文章 on b1indsight</title>
+		<link>https://b1indsight.github.io/categories/python%E5%85%B6%E4%BB%96%E6%96%87%E7%AB%A0/</link>
+		<description>Recent content in Python其他文章 on b1indsight</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 02 Mar 2022 22:03:50 +0800</lastBuildDate>
+		
+			<atom:link href="https://b1indsight.github.io/categories/python%E5%85%B6%E4%BB%96%E6%96%87%E7%AB%A0/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Super函数和mro算法</title>
+				<link>https://b1indsight.github.io/posts/super_and_mro_algorithm/</link>
+				<pubDate>Wed, 02 Mar 2022 22:03:50 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/super_and_mro_algorithm/</guid>
+				<description>&lt;p&gt;&lt;code&gt;super()&lt;/code&gt;作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作&lt;code&gt;super()&lt;/code&gt;的一个考古，主要包括以下几个部分：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;super()&lt;/code&gt;的定义和用法&lt;/li&gt;&#xA;&lt;li&gt;构造&lt;code&gt;__mro__&lt;/code&gt;属性中类继承顺序线性化的算法&lt;/li&gt;&#xA;&lt;li&gt;提供了一个&lt;code&gt;super()&lt;/code&gt;的简单实现&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;super的定义和用法&#34;&gt;&lt;code&gt;super()&lt;/code&gt;的定义和用法&lt;a class=&#34;anchor&#34; href=&#34;#super%e7%9a%84%e5%ae%9a%e4%b9%89%e5%92%8c%e7%94%a8%e6%b3%95&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;首先提供一个&lt;code&gt;super(type, object-or-type)&lt;/code&gt;的定义：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Q&#39;s magic</title>
+				<link>https://b1indsight.github.io/posts/q_magic/</link>
+				<pubDate>Sun, 20 Sep 2020 17:05:31 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/q_magic/</guid>
+				<description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;a class=&#34;anchor&#34; href=&#34;#%e5%89%8d%e8%a8%80&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种：&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;code&gt;import q&lt;/code&gt;之后， 使用&lt;code&gt;q(value)&lt;/code&gt;来 print value 的值，或是使用&lt;code&gt;q/value&lt;/code&gt;， 或者&lt;code&gt;q|value&lt;/code&gt;，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;在函数定义前加&lt;code&gt;@q&lt;/code&gt;的修饰器,可以print 函数参数，返回值，运行时间等信息&#xA;本文用来展示q这个库是如何在300+行代码的篇幅下，完成这样的功能的。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+	</channel>
 </rss>

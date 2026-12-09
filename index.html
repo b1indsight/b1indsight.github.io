@@ -1,50 +1,73 @@
 <!DOCTYPE html>
-<html lang="zh-cn" dir="ltr">
+<html lang="zh-cn" dir="ltr"
+    data-theme="catppuccin-light"
+    data-layout="centered">
+
 <head>
-	<meta name="generator" content="Hugo 0.124.1">
-  <meta charset="UTF-8">
+  
+  <meta name="generator" content="Hugo 0.172.0">
+  <meta name="generator-theme" content="Book Theme: https://github.com/alex-shpak/hugo-book">
+
+
+
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content=" 正常事故 在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。 Super函数和mro算法 super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： Q&#39;s magic 前言 # Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用 Flask 源码阅读（1） : request的处理流程 前言 # 本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合ws 从零开始的python解释器（1） 最基础的字节码序列求值器的实现 JUC包AQS设计 基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充 斯科特杨的高效率方法 简单构建的可行提高效率体系 ">
+<meta name="description" content=" 2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#343a40">
-<meta name="color-scheme" content="light dark"><meta property="og:title" content="" />
-<meta property="og:description" content="learning and writing" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://b1indsight.github.io/" /><meta property="og:image" content="https://b1indsight.github.io/images/og-featured.png" />
-<title> | b1indsight</title>
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3440">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no"><meta property="og:url" content="https://b1indsight.github.io/">
+	<meta property="og:site_name" content="b1indsight">
+	<meta property="og:title" content="b1indsight">
+	<meta property="og:description" content="2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="website">
+		<meta property="og:image" content="https://b1indsight.github.io/images/og-featured.png">
+
+
+	<meta itemprop="name" content="b1indsight">
+	<meta itemprop="description" content="2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
+	<meta itemprop="datePublished" content="2026-12-09T02:34:00+08:00">
+	<meta itemprop="dateModified" content="2026-12-09T02:34:00+08:00">
+	<meta itemprop="wordCount" content="51">
+	<meta itemprop="image" content="https://b1indsight.github.io/images/og-featured.png">
+
+<title>b1indsight • b1indsight</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
 <link rel="manifest" href="/manifest.json">
-<link rel="icon" href="/favicon.png" >
 <link rel="canonical" href="https://b1indsight.github.io/">
-<link rel="stylesheet" href="/book.min.f8de3645fe00591b41524aee174e19edd98a22255a2930a0cdc82a94835ba387.css" integrity="sha256-&#43;N42Rf4AWRtBUkruF04Z7dmKIiVaKTCgzcgqlINbo4c=" crossorigin="anonymous">
-  <script defer src="/flexsearch.min.js"></script>
-  <script defer src="/zh.search.min.f0a0d51efc21da59a37a8ec2e2780e2f26d065ba7dd9400f634491df81bdc3a6.js" integrity="sha256-8KDVHvwh2lmjeo7C4ngOLybQZbp92UAPY0SR34G9w6Y=" crossorigin="anonymous"></script>
-<link rel="alternate" type="application/rss+xml" href="https://b1indsight.github.io/index.xml" title="b1indsight" />
-<!--
-Made with Book Theme
-https://github.com/alex-shpak/hugo-book
--->
+<link rel="stylesheet" href="/book.min.744580663b76732a2e0d75f87cbd539117d0ba6f0564f993fe275aa1967a6766.css" integrity="sha256-dEWAZjt2cyouDXX4fL1TkRfQum8FZPmT/idaoZZ6Z2Y=" crossorigin="anonymous">
+
+
+<script type="module" src="/zh.search.min.bde27da20eb2204d60e6d0dc1896eb66b03bf33a861331b1837074f3675ecb6f.js" integrity="sha256-veJ9og6yIE1g5tDcGJbrZrA78zqGEzGxg3B082dey28=" crossorigin="anonymous"></script><link rel="alternate" type="application/rss+xml" href="https://b1indsight.github.io/index.xml" title="" />
+
   
 </head>
-<body dir="ltr">
-  <input type="checkbox" class="hidden toggle" id="menu-control" />
-  <input type="checkbox" class="hidden toggle" id="toc-control" />
-  <main class="container flex">
-    <aside class="book-menu">
-      <div class="book-menu-content">
-        
+
+<body dir="ltr" class="book-kind-home book-type-page">
+  <div class="book-container flex">
+    
+<aside class="book-menu" aria-label="Menu">
+  <div class="book-menu-content">
+    
   <nav>
-<h2 class="book-brand">
+<div class="book-brand">
   <a class="flex align-center" href="/"><span>b1indsight</span>
   </a>
-</h2>
-
-
-<div class="book-search">
-  <input type="text" id="book-search-input" placeholder="搜索" aria-label="搜索" maxlength="64" data-hotkeys="s/" />
-  <div class="book-search-spinner hidden"></div>
-  <ul id="book-search-results"></ul>
 </div>
 
+<div class="book-search hidden">
+  <input id="book-search-input" type="text" role="searchbox" enterkeyhint="search"
+    placeholder="搜索"
+    aria-label="搜索"
+    maxlength="64" />
+  <div class="book-search-spinner hidden"></div>
+  <ul id="book-search-results" aria-live="polite"></ul>
+</div>
+<script>document.querySelector(".book-search").classList.remove("hidden")</script>
 
 
 
@@ -53,12 +76,6 @@ https://github.com/alex-shpak/hugo-book
 
 
 
-
-
-
-  
-
-  
 
 
 
@@ -72,7 +89,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/" class="">Posts</a>
+    <a href="/posts/" class="">
+      Posts</a>
   
 
           
@@ -85,7 +103,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/normal_accident/" class="">正常事故</a>
+    <a href="/posts/2026_rag/" class="">
+      2026的RAG</a>
   
 
         </li>
@@ -98,7 +117,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/super_and_mro_algorithm/" class="">Super函数和mro算法</a>
+    <a href="/posts/normal_accident/" class="">
+      正常事故</a>
   
 
         </li>
@@ -111,7 +131,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/q_magic/" class="">Q&#39;s magic</a>
+    <a href="/posts/super_and_mro_algorithm/" class="">
+      Super函数和mro算法</a>
   
 
         </li>
@@ -124,7 +145,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/read_flask_source_code_1/" class="">Flask 源码阅读（1） : request的处理流程</a>
+    <a href="/posts/q_magic/" class="">
+      Q&#39;s magic</a>
   
 
         </li>
@@ -137,7 +159,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/from_zero_to_a_python_interpreter_1/" class="">从零开始的python解释器（1）</a>
+    <a href="/posts/read_flask_source_code_1/" class="">
+      Flask 源码阅读（1） : request的处理流程</a>
   
 
         </li>
@@ -150,7 +173,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/juc_aqs/" class="">JUC包AQS设计</a>
+    <a href="/posts/from_zero_to_a_python_interpreter_1/" class="">
+      从零开始的python解释器（1）</a>
   
 
         </li>
@@ -163,7 +187,22 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/posts/effecient_method_of_scotty/" class="">斯科特杨的高效率方法</a>
+    <a href="/posts/juc_aqs/" class="">
+      JUC包AQS设计</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/effecient_method_of_scotty/" class="">
+      斯科特杨的高效率方法</a>
   
 
         </li>
@@ -181,7 +220,8 @@ https://github.com/alex-shpak/hugo-book
   
 
   
-    <a href="/about/" class="">About</a>
+    <a href="/about/" class="">
+      About</a>
   
 
         </li>
@@ -199,22 +239,8 @@ https://github.com/alex-shpak/hugo-book
 
 
 
-  
-<ul>
-  
-  <li>
-    <a href="https://github.com/b1indsight"  target="_blank" rel="noopener">
-        github
-      </a>
-  </li>
-  
-  <li>
-    <a href="/tags/"  target="_blank" rel="noopener">
-        Tags
-      </a>
-  </li>
-  
-</ul>
+<ul><li><a href="https://github.com/b1indsight" title="Github" target="_blank" rel="noopener">Github</a></li><li><a href="/tags/" title="Tags">Tags</a></li></ul>
+
 
 
 
@@ -229,42 +255,41 @@ https://github.com/alex-shpak/hugo-book
   <script>(function(){var e=document.querySelector("aside .book-menu-content");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
 
 
+
+  </div>
+</aside>
  
-      </div>
-    </aside>
 
-    <div class="book-page">
-      <header class="book-header">
-        
-  <div class="flex align-center justify-between">
-  <label for="menu-control">
-    <img src="/svg/menu.svg" class="book-icon" alt="Menu" />
+    <header class="book-header hidden">
+      
+  <div class="flex align-center justify-between gap">
+  <input type="checkbox" class="toggle" id="menu-control" />
+  <label for="menu-control" aria-label="Menu">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#menu"></use></svg>
   </label>
 
-  <strong></strong>
-
-  <label for="toc-control">
-    
-    <img src="/svg/toc.svg" class="book-icon" alt="Table of Contents" />
-    
-  </label>
+  <div class="book-brand">
+  <a class="flex align-center" href="/"><span>b1indsight</span>
+  </a>
 </div>
 
 
   
-  <aside class="hidden clearfix">
-    
+  <input type="checkbox" class="toggle" id="toc-control" />
+  <label for="toc-control" aria-label="Table of Contents">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#toc"></use></svg>
+  </label>
   
-<nav id="TableOfContents"></nav>
+</div>
 
-
-
-  </aside>
-  
  
-      </header>
+    </header>
 
+    <main class="book-page">
       
+      
+  
+
       
   <article class="markdown book-article">
 
@@ -272,52 +297,57 @@ https://github.com/alex-shpak/hugo-book
   <dl>
 
   <dt>
+    <a href="/posts/2026_rag/">2026的RAG</a>
+  </dt>
+  <dd class="markdown-inner">一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估
+  </dd>
+  
+  <dt>
     <a href="/posts/normal_accident/">正常事故</a>
   </dt>
-  <dd class="markdown-inner">
-    在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。
+  <dd class="markdown-inner">在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。
   </dd>
   
   <dt>
     <a href="/posts/super_and_mro_algorithm/">Super函数和mro算法</a>
   </dt>
-  <dd class="markdown-inner">
-    super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分：
+  <dd class="markdown-inner">super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分：
+super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义：
+
   </dd>
   
   <dt>
     <a href="/posts/q_magic/">Q&#39;s magic</a>
   </dt>
-  <dd class="markdown-inner">
-    前言 # Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用
+  <dd class="markdown-inner">前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种：
+import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值
+在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。
+
   </dd>
   
   <dt>
     <a href="/posts/read_flask_source_code_1/">Flask 源码阅读（1） : request的处理流程</a>
   </dt>
-  <dd class="markdown-inner">
-    前言 # 本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合ws
+  <dd class="markdown-inner">前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。
+
   </dd>
   
   <dt>
     <a href="/posts/from_zero_to_a_python_interpreter_1/">从零开始的python解释器（1）</a>
   </dt>
-  <dd class="markdown-inner">
-    最基础的字节码序列求值器的实现
+  <dd class="markdown-inner">最基础的字节码序列求值器的实现
   </dd>
   
   <dt>
     <a href="/posts/juc_aqs/">JUC包AQS设计</a>
   </dt>
-  <dd class="markdown-inner">
-    基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充
+  <dd class="markdown-inner">基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充
   </dd>
   
   <dt>
     <a href="/posts/effecient_method_of_scotty/">斯科特杨的高效率方法</a>
   </dt>
-  <dd class="markdown-inner">
-    简单构建的可行提高效率体系
+  <dd class="markdown-inner">简单构建的可行提高效率体系
   </dd>
   
 </dl>
@@ -332,46 +362,82 @@ https://github.com/alex-shpak/hugo-book
         
   <div class="flex flex-wrap justify-between">
 
-
-
-
+<div>
 
 </div>
 
+<div>
 
+</div>
 
-  <script>(function(){function e(e){const t=window.getSelection(),n=document.createRange();n.selectNodeContents(e),t.removeAllRanges(),t.addRange(n)}document.querySelectorAll("pre code").forEach(t=>{t.addEventListener("click",function(){if(window.getSelection().toString())return;e(t.parentElement),navigator.clipboard&&navigator.clipboard.writeText(t.parentElement.textContent)})})})()</script>
+</div>
 
+<div class="flex flex-wrap justify-between">
+    <span>
+    
+    </span>
+    <span>
+    
+      <a href="/posts/" class="flex align-center">
+        <span>Posts</span>
+        <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#forward"></use></svg>
+      </a>
+    
+    </span>
+  </div>
 
+ 
+        
+  
  
         
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "628237ae497b43aea84d25eaafd3daf8"}'></script>
-      </footer>
-
-      
+        
   
  
+        
+  
+    <script>(function(){document.querySelectorAll("pre:has(code)").forEach(e=>{e.addEventListener("click",e.focus),e.addEventListener("copy",function(t){if(t.preventDefault(),navigator.clipboard){const t=window.getSelection().toString()||e.textContent;navigator.clipboard.writeText(t)}})})})()</script>
+  
 
-      <label for="menu-control" class="hidden book-menu-overlay"></label>
-    </div>
+      </footer>
+
+      <label for="menu-control" class="hidden book-menu-overlay" aria-hidden="true"></label>
+    </main>
 
     
-    <aside class="book-toc">
-      <div class="book-toc-content">
-        
+  
+  <aside class="book-toc" aria-label="Table of Contents">
+    <div class="book-toc-content">
+      
   
 <nav id="TableOfContents"></nav>
 
 
+
+
+
+
+
+    </div>
+  </aside>
+  
  
-      </div>
-    </aside>
-    
-  </main>
+  </div>
 
   
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
 
 
 

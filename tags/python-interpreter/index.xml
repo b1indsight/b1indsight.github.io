@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Python Interpreter on b1indsight</title>
-    <link>https://b1indsight.github.io/tags/python-interpreter/</link>
-    <description>Recent content in Python Interpreter on b1indsight</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Wed, 17 Jun 2020 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://b1indsight.github.io/tags/python-interpreter/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>从零开始的python解释器（1）</title>
-      <link>https://b1indsight.github.io/posts/from_zero_to_a_python_interpreter_1/</link>
-      <pubDate>Wed, 17 Jun 2020 00:00:00 +0000</pubDate>
-      <guid>https://b1indsight.github.io/posts/from_zero_to_a_python_interpreter_1/</guid>
-      <description>单条字节码的解释运行 # 反编译字节码 # python 字节码形式可以用dis.dis()来反编译code object来获得，先考虑一段简单的python代码</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Python Interpreter on b1indsight</title>
+		<link>https://b1indsight.github.io/tags/python-interpreter/</link>
+		<description>Recent content in Python Interpreter on b1indsight</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 17 Jun 2020 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://b1indsight.github.io/tags/python-interpreter/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>从零开始的python解释器（1）</title>
+				<link>https://b1indsight.github.io/posts/from_zero_to_a_python_interpreter_1/</link>
+				<pubDate>Wed, 17 Jun 2020 00:00:00 +0000</pubDate>
+				<guid>https://b1indsight.github.io/posts/from_zero_to_a_python_interpreter_1/</guid>
+				<description>&lt;h2 id=&#34;单条字节码的解释运行&#34;&gt;单条字节码的解释运行&lt;a class=&#34;anchor&#34; href=&#34;#%e5%8d%95%e6%9d%a1%e5%ad%97%e8%8a%82%e7%a0%81%e7%9a%84%e8%a7%a3%e9%87%8a%e8%bf%90%e8%a1%8c&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;h3 id=&#34;反编译字节码&#34;&gt;反编译字节码&lt;a class=&#34;anchor&#34; href=&#34;#%e5%8f%8d%e7%bc%96%e8%af%91%e5%ad%97%e8%8a%82%e7%a0%81&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;p&gt;python 字节码形式可以用&lt;code&gt;dis.dis()&lt;/code&gt;来反编译code object来获得，先考虑一段简单的python代码:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;a &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;b &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; a &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;反编译之后是：&#xA;&lt;img src=&#34;https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fb1indsight%2FQSbuQtX8Ay.png?alt=media&amp;amp;token=e2261049-5c88-4308-99ea-70f6fc57dd76&#34; alt=&#34;dis.dis(code)&#34; /&gt;&lt;/p&gt;&#xA;&lt;p&gt;可见字节码拥有2Byte长度，前半部分用来标识字节码，后半是参数。其中字节码的参数仅用来标识字节码参数的位置，而不是参数本身。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
