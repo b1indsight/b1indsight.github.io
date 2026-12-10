@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 09 Oct 2026 02:34:00 +0800</lastBuildDate>
+			<lastBuildDate>Thu, 10 Dec 2026 16:57:01 +0800</lastBuildDate>
 		
 			<atom:link href="https://b1indsight.github.io/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>how i code with agent in 2026</title>
+				<link>https://b1indsight.github.io/posts/how_i_code_with_agent_in_2026/</link>
+				<pubDate>Tue, 10 Nov 2026 14:22:00 +0800</pubDate>
+				<guid>https://b1indsight.github.io/posts/how_i_code_with_agent_in_2026/</guid>
+				<description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;a class=&#34;anchor&#34; href=&#34;#%e5%89%8d%e8%a8%80&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;今年年初，llm模型和agent社区产生了两个可以看作是从22年发布以来最大的变化，一是模型执行的时间和流程长度极大的提升，基本上脱离了之前几轮对话之后旧知识大部分丢光了的情况，另一个是openclaw 的底座pi告诉我们只需要read, write, edit, execute, 这四个工具，agent可以依靠命令行做到几乎所有的事。&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>2026的RAG</title>
 				<link>https://b1indsight.github.io/posts/2026_rag/</link>

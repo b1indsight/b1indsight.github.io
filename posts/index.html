@@ -12,24 +12,24 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
+<meta name="description" content="how i code with agent in 2026前言今年年初，llm模型和agent社区产生了两个可以看作是从22年发布以来最大的变化，一是模型执行的时间和流程长度极大的提升，基本上脱离了之前几轮对话之后旧知识大部分丢光了的情况，另一个是openclaw 的底座pi告诉我们只需要read, write, edit, execute, 这四个工具，agent可以依靠命令行做到几乎所有的事。 2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3440">
 <meta name="color-scheme" content="light dark">
 <meta name="format-detection" content="telephone=no"><meta property="og:url" content="https://b1indsight.github.io/posts/">
 	<meta property="og:site_name" content="b1indsight">
 	<meta property="og:title" content="b1indsight">
-	<meta property="og:description" content="2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
+	<meta property="og:description" content="how i code with agent in 2026前言今年年初，llm模型和agent社区产生了两个可以看作是从22年发布以来最大的变化，一是模型执行的时间和流程长度极大的提升，基本上脱离了之前几轮对话之后旧知识大部分丢光了的情况，另一个是openclaw 的底座pi告诉我们只需要read, write, edit, execute, 这四个工具，agent可以依靠命令行做到几乎所有的事。 2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
 	<meta property="og:locale" content="zh_cn">
 	<meta property="og:type" content="website">
 		<meta property="og:image" content="https://b1indsight.github.io/images/og-featured.png">
 
 
 	<meta itemprop="name" content="b1indsight">
-	<meta itemprop="description" content="2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
-	<meta itemprop="datePublished" content="2026-10-09T02:34:00+08:00">
-	<meta itemprop="dateModified" content="2026-10-09T02:34:00+08:00">
-	<meta itemprop="wordCount" content="51">
+	<meta itemprop="description" content="how i code with agent in 2026前言今年年初，llm模型和agent社区产生了两个可以看作是从22年发布以来最大的变化，一是模型执行的时间和流程长度极大的提升，基本上脱离了之前几轮对话之后旧知识大部分丢光了的情况，另一个是openclaw 的底座pi告诉我们只需要read, write, edit, execute, 这四个工具，agent可以依靠命令行做到几乎所有的事。 2026的RAG一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估正常事故在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。Super函数和mro算法super()作为在python中常被使用到的一个方法而言，具有一些有趣的特性，本文可以看作super()的一个考古，主要包括以下几个部分： super()的定义和用法 构造__mro__属性中类继承顺序线性化的算法 提供了一个super()的简单实现 super()的定义和用法首先提供一个super(type, object-or-type)的定义： Q&#39;s magic前言Q 是一个开源库，正如它介绍里所写的那样，它是用来“Quick and dirty debugging output for tired programmers.”，Q的用法主要有两种： import q之后， 使用q(value)来 print value 的值，或是使用q/value， 或者q|value，只要在想 print 的值前加“q/”或“q|”的前缀，即可以print值 在函数定义前加@q的修饰器,可以print 函数参数，返回值，运行时间等信息 本文用来展示q这个库是如何在300&#43;行代码的篇幅下，完成这样的功能的。 Flask 源码阅读（1） : request的处理流程前言本系列试图从flask 1.0版开始阅读一个完整的项目，不同于常见的追踪启动后行为来阅读源码的方式，这一个系列的文章打算从写一个符合wsgi方式的web框架开始，然后逐步完善添加功能的方式来写阅读笔记。 从零开始的python解释器（1）最基础的字节码序列求值器的实现JUC包AQS设计基本是JUC论文读书笔记，没什么独创性，#TODO具体实现及补充斯科特杨的高效率方法简单构建的可行提高效率体系">
+	<meta itemprop="datePublished" content="2026-11-10T14:22:00+08:00">
+	<meta itemprop="dateModified" content="2026-12-10T16:57:01+08:00">
+	<meta itemprop="wordCount" content="65">
 	<meta itemprop="image" content="https://b1indsight.github.io/images/og-featured.png">
 
 <title>Posts • b1indsight</title>
@@ -42,7 +42,7 @@
 <link rel="stylesheet" href="/book.min.c752a522eec510ae73150903c87b93c5432bebdaaaa8cab3a7bac6ab95cca3e4.css" integrity="sha256-x1KlIu7FEK5zFQkDyHuTxUMr69qqqMqzp7rGq5XMo&#43;Q=" crossorigin="anonymous">
 
 
-<script type="module" src="/zh.search.min.bde27da20eb2204d60e6d0dc1896eb66b03bf33a861331b1837074f3675ecb6f.js" integrity="sha256-veJ9og6yIE1g5tDcGJbrZrA78zqGEzGxg3B082dey28=" crossorigin="anonymous"></script><link rel="alternate" type="application/rss+xml" href="https://b1indsight.github.io/posts/index.xml" title="" />
+<script type="module" src="/zh.search.min.22c1214212764ef5ed869991bc60aa358c3552a1156257cbe08c6e1d94bf589d.js" integrity="sha256-IsEhQhJ2TvXthpmRvGCqNYw1UqEVYlfL4IxuHZS/WJ0=" crossorigin="anonymous"></script><link rel="alternate" type="application/rss+xml" href="https://b1indsight.github.io/posts/index.xml" title="" />
 
   
 </head>
@@ -95,6 +95,20 @@
 
           
   <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/how_i_code_with_agent_in_2026/" class="">
+      how i code with agent in 2026</a>
+  
+
+        </li>
+      
     
       
         <li>
@@ -291,6 +305,30 @@
 
 
       
+  
+  <article class="book-post markdown">
+    <h2>
+      <a href="/posts/how_i_code_with_agent_in_2026/">how i code with agent in 2026</a>
+    </h2>
+    <div class="book-post-container flex gap">
+      <div>
+        
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>十一月 10, 2026</span>
+  </a>
+
+
+
+  
+
+  
+
+
+        <div class="book-post-content markdown-inner"><h2 id="前言">前言<a class="anchor" href="#%e5%89%8d%e8%a8%80" aria-label="Link"></a></h2>
+<p>今年年初，llm模型和agent社区产生了两个可以看作是从22年发布以来最大的变化，一是模型执行的时间和流程长度极大的提升，基本上脱离了之前几轮对话之后旧知识大部分丢光了的情况，另一个是openclaw 的底座pi告诉我们只需要read, write, edit, execute, 这四个工具，agent可以依靠命令行做到几乎所有的事。</p></div>
+      </div></div>
+  </article>
   
   <article class="book-post markdown">
     <h2>

@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="ltr"
+    data-theme="catppuccin-light"
+    data-layout="centered">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  
+  <meta name="generator" content="Hugo 0.172.0">
+  <meta name="generator-theme" content="Book Theme: https://github.com/alex-shpak/hugo-book">
+
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="前言今年年初，llm模型和agent社区产生了两个可以看作是从22年发布以来最大的变化，一是模型执行的时间和流程长度极大的提升，基本上脱离了之前几轮对话之后旧知识大部分丢光了的情况，另一个是openclaw 的底座pi告诉我们只需要read, write, edit, execute, 这四个工具，agent可以依靠命令行做到几乎所有的事。
+">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3440">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no"><meta property="og:url" content="http://localhost:1313/posts/new-post/">
+	<meta property="og:site_name" content="b1indsight">
+	<meta property="og:title" content="how i code with agent in 2026">
+	<meta property="og:description" content="前言今年年初，llm模型和agent社区产生了两个可以看作是从22年发布以来最大的变化，一是模型执行的时间和流程长度极大的提升，基本上脱离了之前几轮对话之后旧知识大部分丢光了的情况，另一个是openclaw 的底座pi告诉我们只需要read, write, edit, execute, 这四个工具，agent可以依靠命令行做到几乎所有的事。">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-12-10T16:57:01+08:00">
+		<meta property="article:modified_time" content="2026-12-10T16:57:01+08:00">
+		<meta property="og:image" content="http://localhost:1313/images/og-featured.png">
+
+
+	<meta itemprop="name" content="how i code with agent in 2026">
+	<meta itemprop="description" content="前言今年年初，llm模型和agent社区产生了两个可以看作是从22年发布以来最大的变化，一是模型执行的时间和流程长度极大的提升，基本上脱离了之前几轮对话之后旧知识大部分丢光了的情况，另一个是openclaw 的底座pi告诉我们只需要read, write, edit, execute, 这四个工具，agent可以依靠命令行做到几乎所有的事。">
+	<meta itemprop="datePublished" content="2026-12-10T16:57:01+08:00">
+	<meta itemprop="dateModified" content="2026-12-10T16:57:01+08:00">
+	<meta itemprop="wordCount" content="4341">
+	<meta itemprop="image" content="http://localhost:1313/images/og-featured.png">
+
+<title>how i code with agent in 2026 • b1indsight</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="manifest" href="/manifest.json">
+<link rel="canonical" href="http://localhost:1313/posts/new-post/">
+<link rel="stylesheet" href="/book.min.c752a522eec510ae73150903c87b93c5432bebdaaaa8cab3a7bac6ab95cca3e4.css" integrity="sha256-x1KlIu7FEK5zFQkDyHuTxUMr69qqqMqzp7rGq5XMo&#43;Q=" crossorigin="anonymous">
+
+
+<script type="module" src="/zh.search.min.bde27da20eb2204d60e6d0dc1896eb66b03bf33a861331b1837074f3675ecb6f.js" integrity="sha256-veJ9og6yIE1g5tDcGJbrZrA78zqGEzGxg3B082dey28=" crossorigin="anonymous"></script>
+  
+</head>
+
+<body dir="ltr" class="book-kind-page book-type-posts">
+  <div class="book-container flex">
+    
+<aside class="book-menu" aria-label="Menu">
+  <div class="book-menu-content">
+    
+  <nav>
+<div class="book-brand">
+  <a class="flex align-center" href="/"><span>b1indsight</span>
+  </a>
+</div>
+
+<div class="book-search hidden">
+  <input id="book-search-input" type="text" role="searchbox" enterkeyhint="search"
+    placeholder="搜索"
+    aria-label="搜索"
+    maxlength="64" />
+  <div class="book-search-spinner hidden"></div>
+  <ul id="book-search-results" aria-live="polite"></ul>
+</div>
+<script>document.querySelector(".book-search").classList.remove("hidden")</script>
+
+
+
+
+
+
+
+
+
+
+
+  
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/" class="">
+      Posts</a>
+  
+
+          
+  <ul>
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/new-post/" class="active">
+      how i code with agent in 2026</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/2026_rag/" class="">
+      2026的RAG</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/normal_accident/" class="">
+      正常事故</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/super_and_mro_algorithm/" class="">
+      Super函数和mro算法</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/q_magic/" class="">
+      Q&#39;s magic</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/read_flask_source_code_1/" class="">
+      Flask 源码阅读（1） : request的处理流程</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/from_zero_to_a_python_interpreter_1/" class="">
+      从零开始的python解释器（1）</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/juc_aqs/" class="">
+      JUC包AQS设计</a>
+  
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/posts/effecient_method_of_scotty/" class="">
+      斯科特杨的高效率方法</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+        </li>
+      
+    
+      
+        <li>
+          
+  
+  
+
+  
+    <a href="/about/" class="">
+      About</a>
+  
+
+        </li>
+      
+    
+  </ul>
+
+
+
+
+
+
+
+
+
+
+
+<ul><li><a href="https://github.com/b1indsight" title="Github" target="_blank" rel="noopener">Github</a></li><li><a href="/tags/" title="Tags">Tags</a></li></ul>
+
+
+
+
+
+
+
+</nav>
+
+
+
+
+  <script>(function(){var e=document.querySelector("aside .book-menu-content");addEventListener("beforeunload",function(){localStorage.setItem("menu.scrollTop",e.scrollTop)}),e.scrollTop=localStorage.getItem("menu.scrollTop")})()</script>
+
+
+
+  </div>
+</aside>
+ 
+
+    <header class="book-header hidden">
+      
+  <div class="flex align-center justify-between gap">
+  <input type="checkbox" class="toggle" id="menu-control" />
+  <label for="menu-control" aria-label="Menu">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#menu"></use></svg>
+  </label>
+
+  <div class="book-brand">
+  <a class="flex align-center" href="/"><span>b1indsight</span>
+  </a>
+</div>
+
+
+  
+  <input type="checkbox" class="toggle" id="toc-control" />
+  <label for="toc-control" aria-label="Table of Contents">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#toc"></use></svg>
+  </label>
+  
+</div>
+
+ 
+    </header>
+
+    <main class="book-page">
+      
+      
+
+
+      
+<article class="markdown book-post">
+  <h1>
+    how i code with agent in 2026
+  </h1>
+  
+  <a class="flex align-center text-small book-post-date">
+    <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#calendar"></use></svg>
+    <span>十二月 10, 2026</span>
+  </a>
+
+
+
+  
+
+  
+
+
+  <div class="book-post-content markdown-inner"><h2 id="前言">前言<a class="anchor" href="#%e5%89%8d%e8%a8%80" aria-label="Link"></a></h2>
+<p>今年年初，llm模型和agent社区产生了两个可以看作是从22年发布以来最大的变化，一是模型执行的时间和流程长度极大的提升，基本上脱离了之前几轮对话之后旧知识大部分丢光了的情况，另一个是openclaw 的底座pi告诉我们只需要read, write, edit, execute, 这四个工具，agent可以依靠命令行做到几乎所有的事。</p>
+<p>由于去年后训练带来的模型指令遵循能力的大幅提升加上模型现在真的能以非常高的准确度生成结构化数据，导致openclaw没有步之前autogpt的后尘，变成了一个真的能有效连接各种终端工具的智能胶水。不过我也一直不是openclaw的爱好者，年初我大量使用alma，并且在刚发布的时候说它是一个扩展到桌面客户端的编程agent，基本到今年之后的时间里对于编程流程的改变都自此开始了。</p>
+<h2 id="几点基本观点">几点基本观点<a class="anchor" href="#%e5%87%a0%e7%82%b9%e5%9f%ba%e6%9c%ac%e8%a7%82%e7%82%b9" aria-label="Link"></a></h2>
+<p>在继续后面的内容之前，我必须先说明一下至今为止我对于agent的几个观点，这些都是我组合成当前工作流的核心原则：</p>
+<ol>
+<li>最好利用ai的方式是大量输入对应非常少输出，而不是相反， 但是给ai灌输大量输入对人来说太难了，还得靠ai做这些。其实这一点在ai从chatbot到agent的转换已经做到这一点，现在的spec base的开发流程也基本是这样，plan是好的，但是生成plan还是太累了，靠ai做吧。</li>
+<li>在模型厂提供的agent里总是不一定有最适配的prompt，但是一定有第一流适配的prompt。模型厂的优势是几乎无限大的，他总是有动力并且有能力把自己工作流的步骤和相关内容通过后训练灌入最新的sota模型，所以用gpt最好的tui就还是codex。</li>
+<li>上下文总是稀缺的。这里是一个杰文斯悖论的模仿，我们可以暂时先做另一个模仿的论断，当技术发展导致算力提供增加，反而导致算力更加稀缺。在这里，我指的是当模型的上下文容量变大，agent本身可以承载了更复杂的基建和执行更复杂的事，导致上下文变得稀缺。</li>
+</ol>
+<h2 id="编程语言">编程语言<a class="anchor" href="#%e7%bc%96%e7%a8%8b%e8%af%ad%e8%a8%80" aria-label="Link"></a></h2>
+<p><em>为什么 Rust 更适配 agent 时代</em></p>
+<h3 id="python">Python<a class="anchor" href="#python" aria-label="Link"></a></h3>
+<p>python 作为后gpt时代的语言拥有很多明显的优势，更好的生态，在机器学习方向被广泛使用，更多的库，拥有更多的开源代码可以作为训练数据，模型默认使用python做开发语言。从几年前开始python作为ai时代的语言基本可以说是一个共识。所以这部分内容其实主要回答的问题是，我为什么看好rust更适合agent开发。</p>
+<h3 id="为什么是-rust">为什么是 Rust<a class="anchor" href="#%e4%b8%ba%e4%bb%80%e4%b9%88%e6%98%af-rust" aria-label="Link"></a></h3>
+<p>第一点是rust可能是在llm来临之前最后一个大受欢迎的语言？至少现在依然在开源社区比较流行，这带来了几个与python相同的优势，rust在训练数据占比里也得到优势，模型也同样熟练使用它。另外生态缺陷在后gpt时代并不形成问题，你可以在clean room里直接copy任何你希望拥有对应特性的库，ai总是善于做这个。</p>
+<p>第二点是Rust总是拥有默认良好的性能·，这也是rust宣传和设计目标的一部分。相比python，rust总是明显的更快（显然不太会有明显比python慢的语言），而相比C++这样的语言，rust也不会有显著的性能差距。而且rust足够‘现代’，这意味着你写出来的默认代码就可以拥有良好的性能，而当你需要更大的优化程度的时候，你也同样有手段去做这一点。对于ai来说，优化并不是一个问题，面对这种需要提升数字指标就可以做的事，ai总是有办法。</p>
+<p>第三点在于Rust拥有足够的可靠性，人们相信，rust程序只要能够编译，那么他就能工作。相对于其他编译语言来说，Rust总是有多一点的可靠性保障，类型系统总是可以做到这一点。编译语言相比python这种运行之后才知道自己正确性的语言总是存在优势，因为在agent循环中总是可以更快的方式得到反馈，从而收敛到一个比较正确的状态。</p>
+<p>另外的一个可靠性在于，对于有异味的代码设计，rust总是会强制限制，以至于绕过这些限制会导致明显的异常结构的类型或者实现。我们都知道ai总是会以一种看起来正确的方式去实现你需要的效果，但是并不一定是你希望的方式。rust提供了一种路径，只要你对自己的架构的类型做了有效的控制，那么在review时，你只需要查看到代码里出现了扭曲的类型转换和接口实现，就可以早日闻到架构腐化的气味。而具体的实现代码几乎总是正确的，ai非常善于做这个。</p>
+<h2 id="开发范式">开发范式<a class="anchor" href="#%e5%bc%80%e5%8f%91%e8%8c%83%e5%bc%8f" aria-label="Link"></a></h2>
+<p><em>TDD 与 spec 驱动，为什么不是你需要关注的</em></p>
+<h3 id="tdd">TDD<a class="anchor" href="#tdd" aria-label="Link"></a></h3>
+<p>在ai上帝建立世界的时候，测试总是被第一个创造出来的东西。tdd是现在流行的开发范式，而我可以大胆宣称这是因为tdd是ai默认的工作模式。ai总是善于做这个，被gpt折磨的人一定知道。ai总是擅长添加测试，当然有一些更擅长绕过测试。这里的一个反论是这种行为反而稀释了测试的价值，tdd带来一种虚幻的安全感，仿佛被测试包裹证明了自己的安全性，测试覆盖率越高，安全性越强。ai很容易写出看起来正确的代码，添加一堆垃圾测试，此时重要的是你希望有什么样正确的行为，我现在一般只要求添加少数甜点路径的测试和回归测试。</p>
+<p>现在我认为高覆盖可以对齐的log对系统的整体行为更有效，纵向结构上，可以为单条执行路径添加所有关键节点的结构化日志，横向方面，可以对时间节点的整个系统做snap，通过对一个修改的日志前后变化做详细diff， 之后依靠ai review排除合理变化， 可以尽早发现是否处于正确的路径上，而原本噪音太多导致日志看不过来的问题，在ai面前也并不存在。</p>
+<h3 id="spec-驱动开发">Spec 驱动开发<a class="anchor" href="#spec-%e9%a9%b1%e5%8a%a8%e5%bc%80%e5%8f%91" aria-label="Link"></a></h3>
+<p>spec开发在目前是显学，完全可以看作是plan模式的扩展，基于我们上文的第一点准则，一份plan可以看作是人vibe coding的一个补救，agent不再基于一个简短的念头和简短的话出发，而是先强制生成一份对于行为和遵循规则的完整说明，然后基于这个说明再进行实现。而spec则带来更加强制性的规则，他们生成需求列表，设计规则，实现细则，然后把这些markdown变现成代码。</p>
+<p>这一切看起来都似乎在控制内，直到你在开发过程中发现实现需要再修改一点。我在去年大量使用文档来辅助开发，一个实现大约需要写一份plan，修改和补充相关模块的文档，然后我审查plan，生成代码，最后review。随着参考越来越多的各种技术文档，plan逐渐变成了一个大约有四到五个模块的文档，然后一共有几百行ai生成的文本，而功能实现也差不多这个级别。此时spec变成了更加让人痛苦的部分：阅读代码比阅读这么长的ai生成 markdown更简单，尤其是他们是gpt生成的。当你发现预想的边界行为有其他问题，所要修改时，spec会变得更长（如果你要保留决策内容的时候）。</p>
+<p>这里spec可以看作是在ai的日常工作流程中强制划分了一个切面，让人可以通过这个切面来控制agent的的代码生成。从这个角度来看，存在两个问题，第一点在于spec驱动开发强制重复了这部分知识，如果把代码与文档看作整个开发的交付结果，存在一份知识被两个独立部分相互保存的重复风险，这并不是一个缩减开发复杂度的思路。另外一点在于这个操作对于agent来说也是多余的，agent在spec-&gt;code的这个过程中不仅从spec获得内容，同时也需要搜索读入代码，这带来额外的上下文负担和成本。</p>
+<h3 id="我现在的做法">我现在的做法<a class="anchor" href="#%e6%88%91%e7%8e%b0%e5%9c%a8%e7%9a%84%e5%81%9a%e6%b3%95" aria-label="Link"></a></h3>
+<p>我现在仍然使用plan，但是仅使用几十行的内容，它包含一个预期的效果demo，大约几十行代码，预期的接口签名变更和边界行为说明。然后剩余的部分交给迭代时的review和对结果的检查，当代码看上去并不太结构良好时，就直接在代码附近标注修复，反复直到通过。核心思路在于如果有需要表达的行为，就直接转换为行为测试，迭代中发现缺少的信息，优先补充为注释，其次补充成文档。如果你需要了解spec，将代码作为唯一事实来源由agent生成就好。文档在这里始终是面向人类阅读的，ai到人类的接口，应该始终保持简单。</p>
+<h2 id="agent和工作流">agent和工作流<a class="anchor" href="#agent%e5%92%8c%e5%b7%a5%e4%bd%9c%e6%b5%81" aria-label="Link"></a></h2>
+<p><em>1年后的工作流将会是什么</em></p>
+<h3 id="异步开发和更长程的任务">异步开发和更长程的任务<a class="anchor" href="#%e5%bc%82%e6%ad%a5%e5%bc%80%e5%8f%91%e5%92%8c%e6%9b%b4%e9%95%bf%e7%a8%8b%e7%9a%84%e4%bb%bb%e5%8a%a1" aria-label="Link"></a></h3>
+<p>我使用ai辅助开发从最早的GitHub自动补全开始，然后是codeium的gpt2补全，然后是cursor， claude，codex，最终使用自己写的web界面来远程控制agent协作。agent时代开发整体来看ai native的方向总是对的，另外也由ai模型的进步而收益。同样模型的发展方向是越来越长的单次任务时间和更多的工具操作。</p>
+<p>所以如果要以未来一年后的场景来设计工作流的话，首先应当是需要受益与ai进步的。我发现目前应当是这样的一个工作流程，首先自己发布任务，然后ai在后台执行，自己仅处理ai无法处理的部分和做验收，这样，随着模型能力的提升，其中人工的部分会逐渐减少，直到只有起始与中止需要人工干预为止。</p>
+<h3 id="inbox-与-kanban">Inbox 与 kanban<a class="anchor" href="#inbox-%e4%b8%8e-kanban" aria-label="Link"></a></h3>
+<p>那么真正需要的只有一个Inbox，每天需要做的事是消费Inbox里的事件，推动执行或者验收结果。我原本认为主要需要的是一个kanban，但是实现之后几乎没有使用过这个东西，也没有作任何改进。kanban的初始实现是基本复制github的project看板，我希望可以直接记录足够的想法，然后决定哪些需要被推进，然后实时查看他们的状态。</p>
+<p>但其实现状是，每一条都可以推进，制约他们的是token数和人的注意力，另外一点是‘决定哪些需要被推进’，为这些问题提供一个优先级，应当是交给ai处理的事，这几乎符合适合分配给ai的几个准则之一：一个低失败代价的需要语义判断的任务。开发中真的需要关注一个feature实现的进度吗，如果它需要你自己关注，那么存在2个可能的问题，一是需要你自己介入，此时适合Inbox的系统，另一个是并没有完全适配ai工作流，此时需要你自己改造。</p>
+<h2 id="走向2027">走向2027<a class="anchor" href="#%e8%b5%b0%e5%90%912027" aria-label="Link"></a></h2>
+<p><em>ai review 与 agent 集群协作的未解问题</em></p>
+<h3 id="review">Review<a class="anchor" href="#review" aria-label="Link"></a></h3>
+<p>2027未解决的一件事是review仍然是block整个流程的关键部分，但是纯ai review还是如anthropic大力在用的事。目前我尝试了一段事件的ai review，但是陷入了无限找极端bug然后修复，引入更多问题的循环。很不幸Claude Code Review 也遇到了这个问题，而他们选择了添加一个硬性的上限。 2027年应该可以真正使ai review流畅运作了吧。</p>
+<h3 id="agent-集群协作">Agent 集群协作<a class="anchor" href="#agent-%e9%9b%86%e7%be%a4%e5%8d%8f%e4%bd%9c" aria-label="Link"></a></h3>
+<p>另外一个是如何使agent集群协作，目前sub agent有效的部分我看来只有隔离上下文一个用处，单独无条件开sub agent只有不触发缓存加大消费的效果。同时多agent模拟不同人格，我认为在协作中也只是一个噱头，并不比加载多个skill有更大的区别。最终不同的agent的协作应该只有2个条件适合触发，并发工作或者使用不同模型厂的模型分工任务。我看好的是可以构造运行图，每个agent作为节点同时工作和通信，这个想法是否是对的，还需要继续看看。</p>
+<h2 id="一些思路的来源">一些思路的来源<a class="anchor" href="#%e4%b8%80%e4%ba%9b%e6%80%9d%e8%b7%af%e7%9a%84%e6%9d%a5%e6%ba%90" aria-label="Link"></a></h2>
+<ul>
+<li><a href="http://x.com/tison1096/status/2128793535063511337">gemini的使用</a></li>
+<li><a href="https://brooker.co.za/blog/2026/05/18/whats-easy-whats-hard.html">什么任务适合ai</a></li>
+<li><a href="https://smallcultfollowing.com/babysteps/blog/2026/10/14/agentic-dev-and-rust/#fnref:3">为什么是rust</a></li>
+<li><a href="https://mp.weixin.qq.com/s/x_FUUG4wBUqYs1H5DUtpgQ">agent coding</a></li>
+<li><a href="https://marmelab.com/blog/2025/11/12/spec-driven-development-waterfall-strikes-back.html">spec driven 的一个反例</a></li>
+<li><a href="https://claude.dev/blog/solving-code-review-at-anthropic/">claude code 如何review</a></li>
+<li><a href="https://blog.zhuangty.com/agent-testing-residual/">快照为主的测试</a></li>
+</ul>
+</div>
+</article>
+ 
+      
+
+      <footer class="book-footer">
+        
+  <div class="flex flex-wrap justify-between">
+  <div>
+  
+  </div>
+  <div>
+  
+    <a href="/posts/2026_rag/" class="flex align-center">
+      <span>2026的RAG</span>
+      <svg class="book-icon" aria-hidden="true"><use href="/iconset.min.075abc2f4b2a115c7499b9f31325aecb3d24f471b1e8f41b8a634e4913b10214.svg#forward"></use></svg>
+    </a>
+  
+  </div>
+</div>
+
+ 
+        
+  
+  <div class="book-comments"><script src="https://utteranc.es/client.js"
+        repo="b1indsight/b1indsight.github.io"
+        issue-term="pathname"
+        theme="github-light"
+        crossorigin="anonymous"
+        async>
+</script></div>
+  
+ 
+        
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "628237ae497b43aea84d25eaafd3daf8"}'></script>
+        
+  
+ 
+        
+  
+    <script>(function(){document.querySelectorAll("pre:has(code)").forEach(e=>{e.addEventListener("click",e.focus),e.addEventListener("copy",function(t){if(t.preventDefault(),navigator.clipboard){const t=window.getSelection().toString()||e.textContent;navigator.clipboard.writeText(t)}})})})()</script>
+  
+
+      </footer>
+
+      <label for="menu-control" class="hidden book-menu-overlay" aria-hidden="true"></label>
+    </main>
+
+    
+  
+  <aside class="book-toc" aria-label="Table of Contents">
+    <div class="book-toc-content">
+      
+  
+<nav id="TableOfContents">
+  <ul>
+    <li><a href="#前言">前言</a></li>
+    <li><a href="#几点基本观点">几点基本观点</a></li>
+    <li><a href="#编程语言">编程语言</a>
+      <ul>
+        <li><a href="#python">Python</a></li>
+        <li><a href="#为什么是-rust">为什么是 Rust</a></li>
+      </ul>
+    </li>
+    <li><a href="#开发范式">开发范式</a>
+      <ul>
+        <li><a href="#tdd">TDD</a></li>
+        <li><a href="#spec-驱动开发">Spec 驱动开发</a></li>
+        <li><a href="#我现在的做法">我现在的做法</a></li>
+      </ul>
+    </li>
+    <li><a href="#agent和工作流">agent和工作流</a>
+      <ul>
+        <li><a href="#异步开发和更长程的任务">异步开发和更长程的任务</a></li>
+        <li><a href="#inbox-与-kanban">Inbox 与 kanban</a></li>
+      </ul>
+    </li>
+    <li><a href="#走向2027">走向2027</a>
+      <ul>
+        <li><a href="#review">Review</a></li>
+        <li><a href="#agent-集群协作">Agent 集群协作</a></li>
+      </ul>
+    </li>
+    <li><a href="#一些思路的来源">一些思路的来源</a></li>
+  </ul>
+</nav>
+
+
+
+
+
+
+
+    </div>
+  </aside>
+  
+ 
+  </div>
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
