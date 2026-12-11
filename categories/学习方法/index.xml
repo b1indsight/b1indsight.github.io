@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>学习方法 on b1indsight</title>
-		<link>https://b1indsight.github.io/categories/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/</link>
+		<link>http://localhost:1313/categories/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/</link>
 		<description>Recent content in 学习方法 on b1indsight</description>
 		<generator>Hugo</generator>
 		<language>zh-cn</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Sun, 05 May 2019 16:27:50 +0800</lastBuildDate>
 		
-			<atom:link href="https://b1indsight.github.io/categories/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/categories/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>斯科特杨的高效率方法</title>
-				<link>https://b1indsight.github.io/posts/effecient_method_of_scotty/</link>
+				<link>http://localhost:1313/posts/effecient_method_of_scotty/</link>
 				<pubDate>Sun, 05 May 2019 16:27:50 +0800</pubDate>
-				<guid>https://b1indsight.github.io/posts/effecient_method_of_scotty/</guid>
+				<guid>http://localhost:1313/posts/effecient_method_of_scotty/</guid>
 				<description>&lt;p&gt;在阅读了Scoltt Yang的几本关于高效率的书之后，总结并试着运用了一些关于高效率的方法，在这里做一些总结。&lt;/p&gt;&#xA;&lt;h3 id=&#34;日周目标清单&#34;&gt;日/周目标清单&lt;a class=&#34;anchor&#34; href=&#34;#%e6%97%a5%e5%91%a8%e7%9b%ae%e6%a0%87%e6%b8%85%e5%8d%95&#34; aria-label=&#34;Link&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&#xD;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;建立一个周目标清单，并在每天开始的时候将清单中的一些任务添加到日目标清单中。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;每天日目标清单中的主要工作应该不超过3个，可以让你分配主要的精力在这些任务上面。（这条原则来自于《精力管理》）&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;在做完清单中的所有项之后立刻开始休息，即使你仅使用了3个小时就完成了今天的任务，也要避免继续添加今天的任务，正如我们在小时候会有即使做完作业也会被父母继续添加任务这样的经历，我们应当避免把日目标清单变成普通的todo-list，从而减少每天完成任务的动力。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;每周工作六天，在每周的最后一天不要设置任何需要大量精力的任务，为自己思考休息提供充足的空闲，给自己干涸的电池充满电。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
 			</item>
 	</channel>

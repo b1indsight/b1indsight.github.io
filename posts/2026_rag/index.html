@@ -3,7 +3,7 @@
     data-theme="catppuccin-light"
     data-layout="centered">
 
-<head>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   
   <meta name="generator" content="Hugo 0.172.0">
   <meta name="generator-theme" content="Book Theme: https://github.com/alex-shpak/hugo-book">
@@ -16,7 +16,7 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2e3440">
 <meta name="color-scheme" content="light dark">
-<meta name="format-detection" content="telephone=no"><meta property="og:url" content="https://b1indsight.github.io/posts/2026_rag/">
+<meta name="format-detection" content="telephone=no"><meta property="og:url" content="http://localhost:1313/posts/2026_rag/">
 	<meta property="og:site_name" content="b1indsight">
 	<meta property="og:title" content="2026的RAG">
 	<meta property="og:description" content="一个以元数据和全文检索为主体的 RAG 系统实践：预处理、检索、重排与评估">
@@ -28,7 +28,7 @@
 		<meta property="article:tag" content="RAG">
 		<meta property="article:tag" content="检索">
 		<meta property="article:tag" content="LLM">
-		<meta property="og:image" content="https://b1indsight.github.io/images/og-featured.png">
+		<meta property="og:image" content="http://localhost:1313/images/og-featured.png">
 
 
 	<meta itemprop="name" content="2026的RAG">
@@ -36,7 +36,7 @@
 	<meta itemprop="datePublished" content="2026-10-09T02:34:00+08:00">
 	<meta itemprop="dateModified" content="2026-10-09T02:34:00+08:00">
 	<meta itemprop="wordCount" content="4037">
-	<meta itemprop="image" content="https://b1indsight.github.io/images/og-featured.png">
+	<meta itemprop="image" content="http://localhost:1313/images/og-featured.png">
 	<meta itemprop="keywords" content="RAG,检索,LLM">
 
 <title>2026的RAG • b1indsight</title>
@@ -45,7 +45,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <link rel="manifest" href="/manifest.json">
-<link rel="canonical" href="https://b1indsight.github.io/posts/2026_rag/">
+<link rel="canonical" href="http://localhost:1313/posts/2026_rag/">
 <link rel="stylesheet" href="/book.min.c752a522eec510ae73150903c87b93c5432bebdaaaa8cab3a7bac6ab95cca3e4.css" integrity="sha256-x1KlIu7FEK5zFQkDyHuTxUMr69qqqMqzp7rGq5XMo&#43;Q=" crossorigin="anonymous">
 
 
@@ -360,7 +360,7 @@
 <p>向量检索是一个用向量化之后的查询去查找最近似向量的过程，衡量相似度常用指标是余弦相似度，两向量点积与两向量模长之积相除：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo separator="true">,</mo><mi>B</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mi>A</mi><mo>⋅</mo><mi>B</mi></mrow><mrow><mi mathvariant="normal">∥</mi><mi>A</mi><mi mathvariant="normal">∥</mi><mtext> </mtext><mi mathvariant="normal">∥</mi><mi>B</mi><mi mathvariant="normal">∥</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">
 \cos(A,B) = \frac{A \cdot B}{\Vert A \Vert \, \Vert B \Vert}
-</annotation></semantics></math></span><link rel="stylesheet" href="/katex/katex.min.css" /><p>当两个向量长度都被归一化时，此时余弦相似度可以直接点积得到。</p>
+</annotation></semantics></math></span><p>当两个向量长度都被归一化时，此时余弦相似度可以直接点积得到。</p>
 <h3 id="22-bm25">2.2 BM25<a class="anchor" href="#22-bm25" aria-label="Link"></a></h3>
 <p>BM25的公式如下：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>Score</mtext><mo stretchy="false">(</mo><mi>D</mi><mo separator="true">,</mo><mi>Q</mi><mo stretchy="false">)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mi>q</mi><mo>∈</mo><mi>Q</mi></mrow></munder><mtext>IDF</mtext><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">)</mo><mo>⋅</mo><mtext>TF_part</mtext><mo stretchy="false">(</mo><mi>q</mi><mo separator="true">,</mo><mi>D</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">

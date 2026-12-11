@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>随便写写 on b1indsight</title>
-		<link>https://b1indsight.github.io/categories/%E9%9A%8F%E4%BE%BF%E5%86%99%E5%86%99/</link>
+		<link>http://localhost:1313/categories/%E9%9A%8F%E4%BE%BF%E5%86%99%E5%86%99/</link>
 		<description>Recent content in 随便写写 on b1indsight</description>
 		<generator>Hugo</generator>
 		<language>zh-cn</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Thu, 10 Aug 2023 00:45:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://b1indsight.github.io/categories/%E9%9A%8F%E4%BE%BF%E5%86%99%E5%86%99/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/categories/%E9%9A%8F%E4%BE%BF%E5%86%99%E5%86%99/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>正常事故</title>
-				<link>https://b1indsight.github.io/posts/normal_accident/</link>
+				<link>http://localhost:1313/posts/normal_accident/</link>
 				<pubDate>Thu, 10 Aug 2023 00:45:00 +0800</pubDate>
-				<guid>https://b1indsight.github.io/posts/normal_accident/</guid>
+				<guid>http://localhost:1313/posts/normal_accident/</guid>
 				<description>&lt;p&gt;在查尔斯·佩罗的《高风险系统与正常事故》（后面简称《正常事故》）这本书中，作者认为一些高风险技术的特征表明，不管常规安全措施如何，一种事故的发生是不可避免甚至是正常的。本期的主要内容便是自三里岛事故的部分介绍开始，对正常事故的一些讨论。&lt;/p&gt;</description>
 			</item>
 	</channel>

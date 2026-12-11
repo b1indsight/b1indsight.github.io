@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on b1indsight</title>
-		<link>https://b1indsight.github.io/tags/</link>
+		<link>http://localhost:1313/tags/</link>
 		<description>Recent content in Tags on b1indsight</description>
 		<generator>Hugo</generator>
 		<language>zh-cn</language>
@@ -12,54 +12,54 @@
 		
 			<lastBuildDate>Fri, 09 Oct 2026 02:34:00 +0800</lastBuildDate>
 		
-			<atom:link href="https://b1indsight.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>LLM</title>
-				<link>https://b1indsight.github.io/tags/llm/</link>
+				<link>http://localhost:1313/tags/llm/</link>
 				<pubDate>Fri, 09 Oct 2026 02:34:00 +0800</pubDate>
-				<guid>https://b1indsight.github.io/tags/llm/</guid>
+				<guid>http://localhost:1313/tags/llm/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>RAG</title>
-				<link>https://b1indsight.github.io/tags/rag/</link>
+				<link>http://localhost:1313/tags/rag/</link>
 				<pubDate>Fri, 09 Oct 2026 02:34:00 +0800</pubDate>
-				<guid>https://b1indsight.github.io/tags/rag/</guid>
+				<guid>http://localhost:1313/tags/rag/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>检索</title>
-				<link>https://b1indsight.github.io/tags/%E6%A3%80%E7%B4%A2/</link>
+				<link>http://localhost:1313/tags/%E6%A3%80%E7%B4%A2/</link>
 				<pubDate>Fri, 09 Oct 2026 02:34:00 +0800</pubDate>
-				<guid>https://b1indsight.github.io/tags/%E6%A3%80%E7%B4%A2/</guid>
+				<guid>http://localhost:1313/tags/%E6%A3%80%E7%B4%A2/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Python</title>
-				<link>https://b1indsight.github.io/tags/python/</link>
+				<link>http://localhost:1313/tags/python/</link>
 				<pubDate>Wed, 02 Mar 2022 22:03:50 +0800</pubDate>
-				<guid>https://b1indsight.github.io/tags/python/</guid>
+				<guid>http://localhost:1313/tags/python/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Flask</title>
-				<link>https://b1indsight.github.io/tags/flask/</link>
+				<link>http://localhost:1313/tags/flask/</link>
 				<pubDate>Sun, 02 Aug 2020 21:11:42 +0800</pubDate>
-				<guid>https://b1indsight.github.io/tags/flask/</guid>
+				<guid>http://localhost:1313/tags/flask/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Python Interpreter</title>
-				<link>https://b1indsight.github.io/tags/python-interpreter/</link>
+				<link>http://localhost:1313/tags/python-interpreter/</link>
 				<pubDate>Wed, 17 Jun 2020 00:00:00 +0000</pubDate>
-				<guid>https://b1indsight.github.io/tags/python-interpreter/</guid>
+				<guid>http://localhost:1313/tags/python-interpreter/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>JAVA</title>
-				<link>https://b1indsight.github.io/tags/java/</link>
+				<link>http://localhost:1313/tags/java/</link>
 				<pubDate>Fri, 01 May 2020 16:27:50 +0800</pubDate>
-				<guid>https://b1indsight.github.io/tags/java/</guid>
+				<guid>http://localhost:1313/tags/java/</guid>
 				<description></description>
 			</item>
 	</channel>
