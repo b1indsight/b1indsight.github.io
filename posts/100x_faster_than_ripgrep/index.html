@@ -342,10 +342,10 @@
 <p>在 code agent 中，模型通常通过搜索代码库来获取相关代码块并放入上下文。在一些大型代码库中，单次 <code>rg</code> 搜索的时间可以达到 8-10s，这成为一次循环中耗时的显著部分。本文参考 Cursor 在 2026 年 3 月发布的 blog，它实现了一个更好的代码搜索工具来减少搜索时间，我在这里复刻了它使用的一些优化。</p>
 <p>我在这里并没有对底层正则使用更多的优化方式，仅仅是提前筛选的所需要匹配的文件，通过减少文件数，可以减少大部分匹配成本。因此构建与维护索引成为当前优化的主要部分，再叠加对整个流程的一些优化，使查询速度获得数倍的提升。</p>
 <p>接下来，我会先快速讲讲索引的构建和查询流程，然后分别讲索引构造和查询的优化，最后谈谈如何维护和存储索引。</p>
-<p><img src="content/posts/faster_than_rg/image.png" alt="整体流程" /></p>
+<p><img src="image.png" alt="整体流程" /></p>
 <h2 id="trigram-倒排索引与查询">Trigram 倒排索引与查询<a class="anchor" href="#trigram-%e5%80%92%e6%8e%92%e7%b4%a2%e5%bc%95%e4%b8%8e%e6%9f%a5%e8%af%a2" aria-label="Link"></a></h2>
 <p>首先的优化在于使用三元组（trigram）的倒排索引整个代码库。倒排索引最广为人知的用法是搜索引擎背后的数据结构：爬虫获取到网址及内容后，先用分词器得到词表，再建立每个词到网址的对应关系，最后合并这些对应关系。这样就制作出了由内容到网址的索引，搜索时即可用内容找到对应的网址。下面我们用三元组来构建整个代码库的倒排索引。</p>
-<p><img src="content/posts/faster_than_rg/index.png" alt="" /></p>
+<p><img src="index.png" alt="" /></p>
 <h3 id="为什么是三元组">为什么是三元组<a class="anchor" href="#%e4%b8%ba%e4%bb%80%e4%b9%88%e6%98%af%e4%b8%89%e5%85%83%e7%bb%84" aria-label="Link"></a></h3>
 <p>首先在代码搜索中，我们有使用正则的需求，而不仅仅是搜索完整的关键词，所以需要用字母片段来组成索引 key。一个单词的每三个字母可以构成一个片段；如果使用二元组，则是每两个字母构成一个片段。即使考虑符号，二元组的 key 也只有大约 26*26 64K 个，区分度很低，会降低索引的查询效果。如果使用四元组，每个 key 对应的文件会更少，但 key 本身的数量大约是二元组的平方，内存中的 key 会非常多，存储成本也会很快上升。</p>
 <h3 id="构建与查询流程">构建与查询流程<a class="anchor" href="#%e6%9e%84%e5%bb%ba%e4%b8%8e%e6%9f%a5%e8%af%a2%e6%b5%81%e7%a8%8b" aria-label="Link"></a></h3>
@@ -361,7 +361,7 @@
 <p>对于携带正则语法的匹配，我们先做简单的预处理：如果一个正则片段可以提取出连续的确定性字符片段，就把这些字符片段提取出来，分解成对应的三元组集合。</p>
 <p>这里还有一个很容易做到的附加优化：正则中的“与”“或”操作可以提前到索引查询中计算。对两个单词求“与”时，分别对两个单词做三元组匹配，再对得到的文件集合求交集；求“或”时则求并集。对于潜在可选项少于一定数量的正则候选片段，可以用同样的方式处理，当结果是较小的集合时，直接展开进行索引搜索。</p>
 <p>整体而言，这就是 Google Code Search 这类项目所使用的思路基础。</p>
-<p><img src="content/posts/faster_than_rg/regex.png" alt="" /></p>
+<p><img src="regex.png" alt="" /></p>
 <h2 id="索引算法优化提升区分度">索引算法优化：提升区分度<a class="anchor" href="#%e7%b4%a2%e5%bc%95%e7%ae%97%e6%b3%95%e4%bc%98%e5%8c%96%e6%8f%90%e5%8d%87%e5%8c%ba%e5%88%86%e5%ba%a6" aria-label="Link"></a></h2>
 <h3 id="35-gram带概率的三元组">3.5-gram：带概率的三元组<a class="anchor" href="#35-gram%e5%b8%a6%e6%a6%82%e7%8e%87%e7%9a%84%e4%b8%89%e5%85%83%e7%bb%84" aria-label="Link"></a></h3>
 <p>首先考虑提高 key 的长度，即带概率的三元组，也就是扩充到“3.5 个字符”的 key。建立三元组索引时，检查它的第四位字符，并把第四位字符存入一个布隆过滤器。这样每个“三元组 → 文件”的配对中都带有一个布隆过滤器，保存这个文件中该三元组后面可能出现的第四个字符。</p>
@@ -371,7 +371,7 @@
 <p>另一种构造索引 key 的方式是 Sparse N-gram，你可能在 GitHub 之前的 Code Search 中见过这个技术。传统的 3-gram 索引会提取所有三元组，但对词语查询来说，几个连续的三元组会命中同一批文件，造成大量浪费。</p>
 <p>在这个算法里，我们用不定长的 gram 来组成索引 key，这里的“随机”指的是用确定性的 Hash 来决定 key 的长度。查询时做相同的 N-gram 分解，就能得到相同的查询 key 来搜索。</p>
 <p>接下来要考虑的是需要什么形状的 gram。对于单个查询，总是可以优先使用更有代表性、更长的 N-gram 做基础筛选，再用 3-gram 辅助匹配，以更高的索引利用率筛选文档。这里我们让词的两端拥有更高的权重，同时只保留两端权重大于内部所有字符权重的 gram 串。</p>
-<p><img src="content/posts/faster_than_rg/ngram.png" alt="" /></p>
+<p><img src="ngram.png" alt="" /></p>
 <h3 id="稀有字符加权">稀有字符加权<a class="anchor" href="#%e7%a8%80%e6%9c%89%e5%ad%97%e7%ac%a6%e5%8a%a0%e6%9d%83" aria-label="Link"></a></h3>
 <p>此外还有一个略微提升效果的优化：经过一些测试，我最终选择用基础的英文字符出现概率作为简单的 Hash 备选。我们希望更稀有的英文字符在权重中得分更高，这样生成 N-gram 时就会产生更多以稀有字符开头、位于两端的字符串，对于单个词的分界，也就会生成更多对应的索引 key。</p>
 <h2 id="存储结构与增量维护">存储结构与增量维护<a class="anchor" href="#%e5%ad%98%e5%82%a8%e7%bb%93%e6%9e%84%e4%b8%8e%e5%a2%9e%e9%87%8f%e7%bb%b4%e6%8a%a4" aria-label="Link"></a></h2>
@@ -383,13 +383,13 @@
 <li><strong><code>.lookup</code></strong>：使用文件 id 后，索引主体变为每个 gram key 到文件 id 集合的映射，这是最初版本的索引文件。但这种不定长的紧凑结构有一个明显的问题：只要索引的文件内容有变动，就要从相关的第一个映射行开始重写，直到文件末尾。因此我们把定长的部分提取出来保存到 <code>.lookup</code> 文件中，它维护 gram 到 <code>.postings</code> 的偏移，更新时只需重写对应的行。</li>
 <li><strong><code>.postings</code></strong>：不定长的部分，保存压缩后的文档 id 列表。这里我采用了类似 LSM tree 的方法：每个更新的 posting 都直接在文件尾端追加一个新版本，把更新转换成向尾端的写入，再定期合并旧历史以减少硬盘占用。</li>
 </ul>
-<p><img src="content/posts/faster_than_rg/indexfile.png" alt="" /></p>
+<p><img src="indexfile.png" alt="" /></p>
 <h3 id="一些附属优化">一些附属优化<a class="anchor" href="#%e4%b8%80%e4%ba%9b%e9%99%84%e5%b1%9e%e4%bc%98%e5%8c%96" aria-label="Link"></a></h3>
 <p><strong>内联小的 id 集合</strong></p>
 <p>有些 gram 对应的文件非常少，大概只有一两个。对这些文件直接内联到 lookup 文件中，就可以省去一次查询 posting 文件的操作，原本的 3 次 IO 缩减为 2 次。</p>
 <p><strong>manifest 文件优化</strong></p>
 <p>对于 Chromium 源码这样的大型项目，包含 46 万个文件，生成的索引非常大，即使读取 manifest 文件也要 200ms 以上。这里我用定长的二进制文件代替原本的 JSON，省去了 JSON 反序列化的耗时，同时可以用二分查找来查找对应的文件路径，不用加载全部文件。</p>
-<p><img src="content/posts/faster_than_rg/manifest.png" alt="" /></p>
+<p><img src="manifest.png" alt="" /></p>
 <p><strong>lookup 分页</strong></p>
 <p>鉴于当前的索引大小，我把 lookup 文件分成两部分：第一段是定长的 lookup 分页目录，保存页的起始 key、页内容在 lookup 文件中的 offset、页内 key 的数量，以及页对应的 posting 文件起始 offset。这样 lookup 正文中就可以用约一半的成本存储 posting 的 offset，同时可以用二分查找快速定位需要的页。</p>
 <p><strong>文件 id 编码优化</strong></p>
@@ -399,7 +399,7 @@
 <p><strong>分代设计</strong></p>
 <p>当前的 agent 以 git commit 为基础提交，通常一次提交整个修改，也以 commit 为版本进行回滚和 checkout，因此我在此基础上做了分代设计：clone 代码库时，初始化的索引构成基础版本 B，在其上叠加每个 commit 版本 M，以及未提交部分 Overlay。这样每次回滚和检出都直接转换为对有效版本的选择，不需要重建索引。</p>
 <h2 id="最终得到的效果">最终得到的效果<a class="anchor" href="#%e6%9c%80%e7%bb%88%e5%be%97%e5%88%b0%e7%9a%84%e6%95%88%e6%9e%9c" aria-label="Link"></a></h2>
-<p><img src="content/posts/faster_than_rg/benchmark.png" alt="" />
+<p><img src="benchmark.png" alt="" />
 可以看到，这里最好的情况下有20 - 200倍的性能优势，而在小的仓库里通常也有2倍的速度优势。</p>
 <h2 id="思路来源">思路来源<a class="anchor" href="#%e6%80%9d%e8%b7%af%e6%9d%a5%e6%ba%90" aria-label="Link"></a></h2>
 <ol>
