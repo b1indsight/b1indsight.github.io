@@ -29,9 +29,9 @@
 			</item>
 			<item>
 				<title>100x Faster than ripgrep in code search</title>
-				<link>https://b1indsight.github.io/posts/100x_faster_than_tipgrep/</link>
+				<link>https://b1indsight.github.io/posts/100x_faster_than_ripgrep/</link>
 				<pubDate>Fri, 14 Aug 2026 21:06:00 +0800</pubDate>
-				<guid>https://b1indsight.github.io/posts/100x_faster_than_tipgrep/</guid>
+				<guid>https://b1indsight.github.io/posts/100x_faster_than_ripgrep/</guid>
 				<description>&lt;p&gt;其实这是一个夸张标题，基本只有Chromium这种库会有20-200倍差距，一般库差距在2-10倍左右。&lt;/p&gt;&#xA;&lt;p&gt;在 code agent 中，模型通常通过搜索代码库来获取相关代码块并放入上下文。在一些大型代码库中，单次 &lt;code&gt;rg&lt;/code&gt; 搜索的时间可以达到 8-10s，这成为一次循环中耗时的显著部分。本文参考 Cursor 在 2026 年 3 月发布的 blog，它实现了一个更好的代码搜索工具来减少搜索时间，我在这里复刻了它使用的一些优化。&lt;/p&gt;</description>
 			</item>
 			<item>
